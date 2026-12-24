@@ -39,7 +39,8 @@ body {
   flex-shrink: 0;
 }
 .topbar h1 { margin: 0; font-size: 1.3rem; color: var(--primary-dark); }
-.site-icon { width: 28px; height: 28px; vertical-align: -5px; margin-right: 6px; }
+.topbar-text { display: flex; align-items: center; gap: 8px; }
+.site-icon { width: 28px; height: 28px; flex-shrink: 0; }
 .topbar p { margin: 2px 0 0; color: var(--muted); font-size: 0.9rem; }
 .places-count { color: var(--muted); font-size: 0.9rem; }
 
