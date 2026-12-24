@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Map pin in the site's primary green -->
+  <path d="M32 3C19.8 3 11 13.2 11 24.5 11 40.5 32 61 32 61s21-20.5 21-36.5C53 13.2 44.2 3 32 3z" fill="#2e7d4f"/>
+  <!-- White circle in the pin head -->
+  <circle cx="32" cy="24" r="11.5" fill="#ffffff"/>
+  <!-- Leaf inside the circle -->
+  <path d="M32 16.5c5.5 3.5 5.5 11.5 0 15.5-5.5-4-5.5-12 0-15.5z" fill="#2e7d4f"/>
+  <path d="M32 18.5v12" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

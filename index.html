@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Imaginaria Nature</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-text">
+      <h1 id="site-title"><img class="site-icon" src="assets/icon.svg" alt=""> Imaginaria Nature</h1>
+      <p id="site-subtitle"></p>
+    </div>
+    <nav class="topbar-nav">
+      <a href="index.html" class="nav-link active" data-i18n="nav.map">Map</a>
+      <a href="places.html" class="nav-link" data-i18n="nav.allPlaces">All places</a>
+    </nav>
+    <div class="topbar-actions">
+      <select id="lang-switcher" class="lang-switcher" aria-label="Language"></select>
+      <span id="places-count" class="places-count"></span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- Боковая панель: точка пользователя и фильтры.
+         Список мест вынесен на отдельную страницу places.html. -->
+    <aside class="sidebar">
+      <section class="card user-point-card">
+        <h2 data-i18n="userPoint.title">📍 Your point</h2>
+        <p class="hint" data-i18n="userPoint.hint"></p>
+        <div class="btn-row">
+          <button id="btn-geolocation" class="btn btn-primary" data-i18n="userPoint.geolocation">My geolocation</button>
+          <button id="btn-pick-point" class="btn" data-i18n="userPoint.pick">Set on the map</button>
+          <button id="btn-clear-point" class="btn btn-ghost" hidden data-i18n="userPoint.clear">Reset</button>
+        </div>
+        <p id="user-point-status" class="status-text"></p>
+        <p id="pick-mode-hint" class="pick-hint" hidden data-i18n="userPoint.pickHint"></p>
+      </section>
+
+      <section class="card filters-card">
+        <h2 data-i18n="filters.title">🔍 Filters</h2>
+
+        <label class="field">
+          <span data-i18n="filters.search">Search by name</span>
+          <input id="filter-search" type="search" data-i18n-placeholder="filters.searchPlaceholder">
+        </label>
+
+        <label class="field">
+          <span data-i18n="filters.type">Place type</span>
+          <select id="filter-type"></select>
+        </label>
+
+        <label class="field">
+          <span data-i18n="filters.season">Best season</span>
+          <select id="filter-season"></select>
+        </label>
+
+        <label class="field">
+          <span data-i18n="filters.difficulty">Trail difficulty — no higher than</span>
+          <select id="filter-difficulty"></select>
+        </label>
+
+        <label class="field">
+          <span><span data-i18n="filters.trailLength">Trail length: </span><output id="filter-trail-output"></output></span>
+          <input id="filter-trail" type="range" min="1" max="15" step="0.5" value="15">
+        </label>
+
+        <label class="field disabled" id="field-distance">
+          <span><span data-i18n="filters.distanceFromPoint">Distance from your point: </span><output id="filter-distance-output"></output></span>
+          <input id="filter-distance" type="range" min="10" max="500" step="10" value="500">
+        </label>
+
+        <label class="checkbox-field">
+          <input id="filter-only-trail" type="checkbox">
+          <span data-i18n="filters.onlyWithTrail">Only places with a trail</span>
+        </label>
+
+        <label class="field">
+          <span data-i18n="filters.sort">Sort</span>
+          <select id="filter-sort">
+            <option value="name" data-i18n="filters.sortName">By name</option>
+            <option value="rating" data-i18n="filters.sortRating">By rating</option>
+            <option value="trail" data-i18n="filters.sortTrail">By trail length (shortest first)</option>
+            <option value="distance" id="sort-distance-option" disabled data-i18n="filters.sortDistance">By distance from the point</option>
+          </select>
+        </label>
+
+        <button id="btn-reset-filters" class="btn btn-ghost" data-i18n="filters.reset">Reset filters</button>
+        <p class="hint" data-i18n="filters.hintList"></p>
+      </section>
+    </aside>
+
+    <!-- Карта + карточка места поверх неё -->
+    <div class="map-wrap">
+      <div id="map"></div>
+
+      <article id="detail-panel" class="detail-panel" hidden>
+        <button id="detail-close" class="detail-close" aria-label="Close card">✕</button>
+        <div id="detail-content"></div>
+      </article>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/place-card.js"></script>
+  <script src="js/map.js"></script>
+</body>
+</html>

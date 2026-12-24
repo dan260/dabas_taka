@@ -1,0 +1,3751 @@
+[
+ {
+  "id": "abula-taka",
+  "name": {
+   "lv": "Ābuļa taka",
+   "en": "Ābula River Trail",
+   "ru": "Тропа Абуля"
+  },
+  "type": "river",
+  "region": {
+   "lv": "Brenguļi",
+   "en": "Brenguļi",
+   "ru": "Бренгули"
+  },
+  "description": {
+   "lv": "Gar vienu no retajām upēm Latvijā, kurai vārds latviešu valodā ir vīriešu dzimtē — Abuli, ved pastaigu taka, kas visos gadalaikos pārsteigs gan ar plašiem ainaviskiem skatiem, gan maziem dabas brīnumiem tuvplānā. Taka seko upes krastam cauri mežainām gravām un līkumiem, kur upe veido krāčus un atsegumus.",
+   "en": "Along one of the rare rivers in Latvia whose name is masculine in Latvian — the Ābula — runs a walking trail that surprises in every season, with both wide scenic views and small wonders up close. The trail follows the riverbank through wooded gorges and bends, where the river forms rapids and outcrops.",
+   "ru": "Вдоль одной из немногих рек Латвии, название которой в латышском языке — мужского рода, — Абули, идёт пешеходная тропа, которая в любое время года удивляет и широкими живописными видами, и небольшими природными чудесами вблизи. Тропа следует вдоль берега реки через лесистые овраги и излучины, где река образует пороги и обнажения."
+  },
+  "lat": 57.3209,
+  "lng": 25.2007,
+  "image": "assets/book/abula-1.jpg",
+  "rating": 4.7,
+  "difficulty": "medium",
+  "trailLengthKm": 11.0,
+  "elevationGainM": 80,
+  "durationHours": 3.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "16–19"
+ },
+ {
+  "id": "adamovas-dabas-taka",
+  "name": {
+   "lv": "Adamovas dabas taka",
+   "en": "Adamova Nature Trail",
+   "ru": "Природная тропа Адамовы"
+  },
+  "type": "cliff",
+  "region": {
+   "lv": "Krāslava",
+   "en": "Krāslava",
+   "ru": "Краслава"
+  },
+  "description": {
+   "lv": "Taka vijas cauri īpaši aizsargājamam ainavu apvidum „Augšdaugava” un dabas parkam „Daugavas loki” — gar Adamovas krauju, kas ir viena no garākajām un augstākajām Daugavas kraujām. Taka ved gar smilšakmens atsegumiem un klinšu sienām, kurās dažviet izveidojušās alas un nišas.",
+   "en": "The trail winds through the protected landscape area “Augšdaugava” and the nature park “Daugavas loki”, along the Adamova cliff — one of the longest and highest cliffs of the Daugava. The trail runs along sandstone outcrops and cliff walls, with small caves and niches in places.",
+   "ru": "Тропа петляет через особо охраняемый ландшафтный район «Аугшдаугава» и природный парк «Даугавские изгибы» — вдоль скалы Адамова, одной из самых длинных и высоких скал на Даугаве. Тропа идёт вдоль песчаниковых обнажений и скальных стен, в которых местами образовались небольшие пещеры и ниши."
+  },
+  "lat": 55.8943,
+  "lng": 27.1347,
+  "image": "assets/photos/adamovas-dabas-taka.jpg",
+  "rating": 4.7,
+  "difficulty": "medium",
+  "trailLengthKm": 1.8,
+  "elevationGainM": 60,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "20–21"
+ },
+ {
+  "id": "aizvikiu-parka-takas",
+  "name": {
+   "lv": "Aizvīķu parka takas",
+   "en": "Aizvīķi Park Trails",
+   "ru": "Парковые тропы Айвиков"
+  },
+  "type": "park",
+  "region": {
+   "lv": "Aizvīķi",
+   "en": "Aizvīķi",
+   "ru": "Айвики"
+  },
+  "description": {
+   "lv": "Pastaigu takas ved cauri Aizvīķu muižas parka ainavā, kur saplūst parka alejas, dīķi un meža nostūri. Taka ved cauri muižas vai parka ainavā — pa alejām, ap sakoptiem dārziem un vēsturiskiem objektiem.",
+   "en": "Walking trails lead through the landscape of Aizvīķi manor park, where park alleys, ponds and forest corners come together. The trail passes through a manor or park landscape — along alleys, tended gardens and historic sights.",
+   "ru": "Пешеходные тропы идут через пейзаж усадебного парка Айвики, где соединяются парковые аллеи, пруды и лесные уголки. Тропа идёт через усадебный или парковый пейзаж — по аллеям, ухоженным садам и историческим объектам."
+  },
+  "lat": 56.3297,
+  "lng": 21.7262,
+  "image": "assets/photos/aizvikiu-parka-takas.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 3.0,
+  "elevationGainM": 20,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "22–23"
+ },
+ {
+  "id": "akla-purva-taka",
+  "name": {
+   "lv": "Aklā purva taka",
+   "en": "Blind Bog Trail",
+   "ru": "Тропа Слепого болота"
+  },
+  "type": "bog",
+  "region": {
+   "lv": "Aklais purvs",
+   "en": "Aklais purvs",
+   "ru": "Слепое болото"
+  },
+  "description": {
+   "lv": "Īsa purva taka, kas iepazīstina ar Aklā purva mitrajām ainavām, avotiem un purva augu sabiedrībām. Taka ved pa koka laipām cauri purvam, kur var vērot purva ainavu, ezeriņus un retus augus.",
+   "en": "A short bog trail introducing the wet landscapes, springs and bog plant communities of Aklais purvs. The trail runs on wooden boardwalks through the bog, where you can see bog landscapes, small bog lakes and rare plants.",
+   "ru": "Короткая болотная тропа, знакомящая с влажными ландшафтами, источниками и растительными сообществами болота Аклайс. Тропа идёт по деревянным настилам через болото, где можно увидеть болотистые пейзажи, болотные озёрца и редкие растения."
+  },
+  "lat": 56.5177,
+  "lng": 26.6794,
+  "image": "assets/photos/akla-purva-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "24–25"
+ },
+ {
+  "id": "akmenupes-dabas-taka",
+  "name": {
+   "lv": "Akmeņupes dabas taka",
+   "en": "Akmeņupe Nature Trail",
+   "ru": "Природная тропа Акмене"
+  },
+  "type": "river",
+  "region": {
+   "lv": "Akmeņupe",
+   "en": "Akmeņupe",
+   "ru": "Акмене"
+  },
+  "description": {
+   "lv": "Taka seko Akmeņupes gravainajai ielejai, kur upes straume veido krāčus un mazus ūdenskritumus. Taka seko upes krastam cauri mežainām gravām un līkumiem, kur upe veido krāčus un atsegumus.",
+   "en": "The trail follows the gullied valley of the Akmeņupe, where the stream forms rapids and small waterfalls. The trail follows the riverbank through wooded gorges and bends, where the river forms rapids and outcrops.",
+   "ru": "Тропа следует за изрезанной оврагами долиной реки Акмене, где течение образует пороги и небольшие водопады. Тропа следует вдоль берега реки через лесистые овраги и излучины, где река образует пороги и обнажения."
+  },
+  "lat": 56.0554,
+  "lng": 26.136,
+  "image": "assets/photos/akmenupes-dabas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 20,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "26–27"
+ },
+ {
+  "id": "amatas-taka",
+  "name": {
+   "lv": "Amatas taka",
+   "en": "Amata River Trail",
+   "ru": "Тропа Амата"
+  },
+  "type": "river",
+  "region": {
+   "lv": "Zvārtes iezis",
+   "en": "Zvārtes iezis",
+   "ru": "Звартес иезерс"
+  },
+  "description": {
+   "lv": "Takas galvenā apskates vieta ir Zvārtes iezis — valsts aizsargāts ģeoloģisks un ģeomorfoloģisks dabas piemineklis Gaujas Nacionālā parka teritorijā, kur Amatas upe apskalo smilšakmens izcilni līdz pat 20 m augstumā. Taka seko upes krastam cauri mežainām gravām un līkumiem, kur upe veido krāčus un atsegumus.",
+   "en": "The trail's main sight is Zvārtes iezis — a nationally protected geological and geomorphological natural monument in Gauja National Park, where the Amata river washes a sandstone outcrop up to 20 m high. The trail follows the riverbank through wooded gorges and bends, where the river forms rapids and outcrops.",
+   "ru": "Главной достопримечательностью тропы является Звартес иезерс — государственный геологический и геоморфологический памятник природы в Гауйском национальном парке, где река Амата омывает песчаниковый выступ высотой до 20 м. Тропа следует вдоль берега реки через лесистые овраги и излучины, где река образует пороги и обнажения."
+  },
+  "lat": 57.246,
+  "lng": 25.1424,
+  "image": "assets/photos/amatas-taka.jpg",
+  "rating": 4.8,
+  "difficulty": "easy",
+  "trailLengthKm": 2.4,
+  "elevationGainM": 30,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "28–31"
+ },
+ {
+  "id": "augstrozes-takas",
+  "name": {
+   "lv": "Augstrozes pilskalna un Augstrozes Lielezera pastaigu takas",
+   "en": "Augstroze Castle Hill and Lake Trails",
+   "ru": "Тропы холма Авгстрозе и озера Авгстрозе"
+  },
+  "type": "peak",
+  "region": {
+   "lv": "Augstroze",
+   "en": "Augstroze",
+   "ru": "Авгстрозе"
+  },
+  "description": {
+   "lv": "Divas pastaigu takas ved apkārt Augstrozes pilskalnam un Augstrozes Lielezeram, atklājot senas apdzīvotības vietas un ezerkrasta ainavas. Maršruts ved uz pauguru vai pilskalnu, no kura paveras plašs skats apkārtnē.",
+   "en": "Two walking trails circle Augstroze castle hill and Augstroze Great Lake, revealing traces of ancient settlement and lakeside landscapes. The route climbs to a hill or ancient castle hill, from where a wide view opens over the surroundings.",
+   "ru": "Две пешеходные тропы идут вокруг городища Авгстрозе и Большого озера Авгстрозе, открывая следы древнего поселения и приозерные пейзажи. Маршрут ведёт на холм или городище, с которого открывается широкий вид на окрестности."
+  },
+  "lat": 57.5195,
+  "lng": 24.9422,
+  "image": "assets/photos/augstrozes-takas.jpg",
+  "rating": 4.3,
+  "difficulty": "medium",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 40,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "32–33"
+ },
+ {
+  "id": "babites-ezera-polderu-taka",
+  "name": {
+   "lv": "Babītes ezera polderu taka",
+   "en": "Babīte Lake Polder Trail",
+   "ru": "Тропа польдеров озера Бабите"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Babītes ezers",
+   "en": "Babītes ezers",
+   "ru": "Озеро Бабите"
+  },
+  "description": {
+   "lv": "Taka ved pa polderu tīklu apkārt Babītes ezeram — trešajam lielākajam ezeram Rīgas tuvumā — kur purva pļavas un ūdens kanāli veido īpašu mitrāju ainavu. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "The trail runs along the polder network around Babīte Lake — the third largest lake near Riga — where bog meadows and water canals form a distinctive wetland landscape. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Тропа идёт по сети польдеров вокруг озера Бабите — третьего по величине озера рядом с Ригой, — где болотистые луга и водные каналы образуют особый ландшафт водно-болотных угодий. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 56.9245,
+  "lng": 23.7533,
+  "image": "assets/photos/babites-ezera-polderu-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 4.0,
+  "elevationGainM": 10,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "34–35"
+ },
+ {
+  "id": "baldones-stastu-taku-mazais-loks",
+  "name": {
+   "lv": "Baldones stāstu taku mazais loks",
+   "en": "Baldone Story Trails — Small Loop",
+   "ru": "Малый круг троп сказок Балдоне"
+  },
+  "type": "trail",
+  "region": {
+   "lv": "Baldone",
+   "en": "Baldone",
+   "ru": "Балдоне"
+  },
+  "description": {
+   "lv": "Īsais lokveida maršruts Baldonē iepazīstina ar pilsētas vēsturi un apkārtnes dabu, savienojot stāstus par vietu ar pastaigu pa parku un mežu. Labiekārtota pastaigu taka ar informācijas stendiem un atpūtas vietām, piemērota mierīgai iepazīšanās pastaigai.",
+   "en": "The short loop in Baldone introduces the town's history and surrounding nature, linking local stories with a walk through the park and forest. A developed walking trail with information boards and rest places, suitable for a calm exploratory walk.",
+   "ru": "Короткий круговой маршрут в Балдоне знакомит с историей города и окружающей природой, связывая местные истории с прогулкой по парку и лесу. Обустроенная пешеходная тропа с информационными стендами и местами отдыха, подходящая для спокойной прогулки."
+  },
+  "lat": 56.7403,
+  "lng": 24.394,
+  "image": "assets/photos/baldones-stastu-taku-mazais-loks.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "36–37"
+ },
+ {
+  "id": "bernatu-dabas-un-izcinu-takas",
+  "name": {
+   "lv": "Bernātu dabas un izziņu takas",
+   "en": "Bernāti Nature and Discovery Trails",
+   "ru": "Природные и познавательные тропы Бернати"
+  },
+  "type": "park",
+  "region": {
+   "lv": "Bernāti",
+   "en": "Bernāti",
+   "ru": "Бернати"
+  },
+  "description": {
+   "lv": "Dabas un izziņu takas Bernātos ved cauri parkam un mežam, kur stendi iepazīstina ar apkārtnes augiem, dzīvniekiem un vēstures liecībām. Taka ved cauri muižas vai parka ainavā — pa alejām, ap sakoptiem dārziem un vēsturiskiem objektiem.",
+   "en": "Nature and discovery trails at Bernāti pass through the park and forest, where boards introduce the local plants, animals and historical remains. The trail passes through a manor or park landscape — along alleys, tended gardens and historic sights.",
+   "ru": "Природные и познавательные тропы в Бернати проходят через парк и лес, где стенды знакомят с местными растениями, животными и историческими памятниками. Тропа идёт через усадебный или парковый пейзаж — по аллеям, ухоженным садам и историческим объектам."
+  },
+  "lat": 56.3786,
+  "lng": 20.9922,
+  "image": "assets/photos/bernatu-dabas-un-izcinu-takas.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 3.0,
+  "elevationGainM": 15,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "38–39"
+ },
+ {
+  "id": "busnieku-ezera-dabas-taka",
+  "name": {
+   "lv": "Būšnieku ezera dabas taka",
+   "en": "Būšnieki Lake Nature Trail",
+   "ru": "Природная тропа озера Бушниеки"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Būšnieku ezers",
+   "en": "Būšnieku ezers",
+   "ru": "Озеро Бушниеки"
+  },
+  "description": {
+   "lv": "Taka ved gar Būšnieku ezera krastu, kur var vērot ūdensputnus un krasta veģetāciju, kas mainās sezonas ritumā. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "The trail runs along the shore of Būšnieki Lake, where waterbirds and shoreline vegetation can be watched changing with the seasons. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Тропа идёт вдоль берега озера Бушниеки, где можно наблюдать водоплавающих птиц и прибрежную растительность, меняющуюся с сезонами. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 57.4451,
+  "lng": 21.6446,
+  "image": "assets/photos/busnieku-ezera-dabas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "40–41"
+ },
+ {
+  "id": "cenas-tirela-laipa",
+  "name": {
+   "lv": "Cenas tīreļa laipa",
+   "en": "Cena Bog Boardwalk",
+   "ru": "Настилы болота Цена"
+  },
+  "type": "bog",
+  "region": {
+   "lv": "Cenas tīrelis",
+   "en": "Cenas tīrelis",
+   "ru": "Болото Цена"
+  },
+  "description": {
+   "lv": "Koka laipa ved cauri Cenas tīrelim — augstajam purvam ar ezeriņiem, purva priedītēm un purva augiem, kuru ainava mainās ar ūdens līmeni. Taka ved pa koka laipām cauri purvam, kur var vērot purva ainavu, ezeriņus un retus augus.",
+   "en": "A wooden boardwalk crosses the Cena bog — a raised bog with bog lakes, bog pines and bog plants, whose landscape changes with the water level. The trail runs on wooden boardwalks through the bog, where you can see bog landscapes, small bog lakes and rare plants.",
+   "ru": "Деревянный настил ведёт через болото Цена — верховое болото с болотными озёрцами, болотными сосенками и болотными растениями, чей пейзаж меняется с уровнем воды. Тропа идёт по деревянным настилам через болото, где можно увидеть болотистые пейзажи, болотные озёрца и редкие растения."
+  },
+  "lat": 56.8513,
+  "lng": 23.8787,
+  "image": "assets/photos/cenas-tirela-laipa.jpg",
+  "rating": 4.4,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "42–43"
+ },
+ {
+  "id": "cirulisu-dabas-taka",
+  "name": {
+   "lv": "Cīrulīšu dabas taka",
+   "en": "Blueberry Nature Trail",
+   "ru": "Природная тропа Черничники"
+  },
+  "type": "forest",
+  "region": {
+   "lv": "Cīrulīši",
+   "en": "Cīrulīši",
+   "ru": "Черничники"
+  },
+  "description": {
+   "lv": "Taka ved cauri mežam, kur pavasarī zied zili violetie cīrulīši, un iepazīstina ar apkārtnes augu un dzīvnieku daudzveidību. Taka vijas cauri mežam, kur var vērot vecas audzes, dižkokus un meža dzīvnieku pēdas.",
+   "en": "The trail runs through a forest where blue-violet blueberry flowers bloom in spring, introducing the plant and animal diversity of the area. The trail winds through the forest, where old stands, giant trees and traces of forest animals can be seen.",
+   "ru": "Тропа идёт через лес, где весной цветут сине-фиолетовые черничники, и знакомит с разнообразием растений и животных окрестностей. Тропа петляет через лес, где можно увидеть старые насаждения, могучие деревья и следы лесных животных."
+  },
+  "lat": 55.8516,
+  "lng": 26.5859,
+  "image": "assets/photos/cirulisu-dabas-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "44–47"
+ },
+ {
+  "id": "cuzu-purva-dabas-taka",
+  "name": {
+   "lv": "Čužu purva dabas taka",
+   "en": "Čuži Bog Nature Trail",
+   "ru": "Природная тропа болота Чужи"
+  },
+  "type": "bog",
+  "region": {
+   "lv": "Čužu purvs",
+   "en": "Čužu purvs",
+   "ru": "Болото Чужи"
+  },
+  "description": {
+   "lv": "Taka ved cauri Čužu purvam un sēravotiem, kur purva ainavu papildina avoti, kas no zemes virzās uz augšu, un purva ezeriņi. Taka ved pa koka laipām cauri purvam, kur var vērot purva ainavu, ezeriņus un retus augus.",
+   "en": "The trail runs through Čuži Bog and its sulphur springs, where the bog landscape is complemented by springs rising from the ground and bog lakes. The trail runs on wooden boardwalks through the bog, where you can see bog landscapes, small bog lakes and rare plants.",
+   "ru": "Тропа идёт через болото Чужи и серные источники, где болотный пейзаж дополняют источники, поднимающиеся из земли, и болотные озёрца. Тропа идёт по деревянным настилам через болото, где можно увидеть болотистые пейзажи, болотные озёрца и редкие растения."
+  },
+  "lat": 57.0211,
+  "lng": 22.7786,
+  "image": "assets/photos/cuzu-purva-dabas-taka.jpg",
+  "rating": 4.4,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "48–51"
+ },
+ {
+  "id": "daugavgrivas-dabas-taka",
+  "name": {
+   "lv": "Daugavgrīvas dabas taka",
+   "en": "Daugavgrīva Nature Trail",
+   "ru": "Природная тропа Даугавгрива"
+  },
+  "type": "coast",
+  "region": {
+   "lv": "Daugavgrīva",
+   "en": "Daugavgrīva",
+   "ru": "Даугавгрива"
+  },
+  "description": {
+   "lv": "Taka ved gar Daugavas ieteku jūrā, kur Daugavgrīvas dabas parks glabā jūras krasta un purva ainavas Rīgas tuvumā. Taka ved gar jūras krastu un kāpām, kur mainās ainava no smilšu pludmalēm līdz vēju pūstam mežam.",
+   "en": "The trail runs along the mouth of the Daugava into the sea, where Daugavgrīva Nature Park preserves seaside and bog landscapes near Riga. The trail runs along the sea coast and dunes, where the landscape changes from sandy beaches to wind-shaped forest.",
+   "ru": "Тропа идёт вдоль устья Даугавы, где природный парк Даугавгрива хранит приморские и болотные пейзажи рядом с Ригой. Тропа идёт вдоль морского побережья и дюн, где пейзаж меняется от песчаных пляжей до ветра изломанного леса."
+  },
+  "lat": 57.0408,
+  "lng": 24.0233,
+  "image": "assets/photos/daugavgrivas-dabas-taka.jpg",
+  "rating": 4.4,
+  "difficulty": "easy",
+  "trailLengthKm": 3.0,
+  "elevationGainM": 10,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "52–53"
+ },
+ {
+  "id": "dinaburgas-pils-taka",
+  "name": {
+   "lv": "Dinaburgas pils taka",
+   "en": "Dinaburg Castle Trail",
+   "ru": "Тропа замка Динабург"
+  },
+  "type": "peak",
+  "region": {
+   "lv": "Daugavpils",
+   "en": "Daugavpils",
+   "ru": "Даугавпилс"
+  },
+  "description": {
+   "lv": "Taka ved apkārt vēsturiskajai Dinaburgas pilij Daugavpils centrā, kur pils un tās apkārtnes vēsture saplūst ar Daugavas krasta ainavu. Maršruts ved uz pauguru vai pilskalnu, no kura paveras plašs skats apkārtnē.",
+   "en": "The trail circles the historic Dinaburg Castle in the centre of Daugavpils, where the castle's history blends with the Daugava riverside landscape. The route climbs to a hill or ancient castle hill, from where a wide view opens over the surroundings.",
+   "ru": "Тропа идёт вокруг исторического замка Динабург в центре Даугавпилса, где история замка сливается с прибрежным пейзажем Даугавы. Маршрут ведёт на холм или городище, с которого открывается широкий вид на окрестности."
+  },
+  "lat": 55.875,
+  "lng": 26.142,
+  "image": "assets/photos/dinaburgas-pils-taka.jpg",
+  "rating": 4.5,
+  "difficulty": "easy",
+  "trailLengthKm": 1.5,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "54–55"
+ },
+ {
+  "id": "dizozolu-dabas-taka",
+  "name": {
+   "lv": "Dižozolu dabas taka",
+   "en": "Giant Oak Nature Trail",
+   "ru": "Тропа могучих дубов"
+  },
+  "type": "forest",
+  "region": {
+   "lv": "Dižozoli",
+   "en": "Dižozoli",
+   "ru": "Могучие дубы"
+  },
+  "description": {
+   "lv": "Taka ved cauri mežam pie dižozoliem — veciem, spēcīgiem ozoliem, kuru stumbri un kroņi kļuvuši par apkārtnes simbolu. Taka vijas cauri mežam, kur var vērot vecas audzes, dižkokus un meža dzīvnieku pēdas.",
+   "en": "The trail runs through a forest to the giant oaks — old, powerful oaks whose trunks and crowns have become a symbol of the area. The trail winds through the forest, where old stands, giant trees and traces of forest animals can be seen.",
+   "ru": "Тропа идёт через лес к могучим дубравам — старым, сильным дубравам, чьи стволы и кроны стали символом окрестностей. Тропа петляет через лес, где можно увидеть старые насаждения, могучие деревья и следы лесных животных."
+  },
+  "lat": 57.1907,
+  "lng": 25.6734,
+  "image": "assets/photos/dizozolu-dabas-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "56–57"
+ },
+ {
+  "id": "drubazu-botanikas-taka",
+  "name": {
+   "lv": "Drubazu botānikas taka",
+   "en": "Drubaza Botanical Trail",
+   "ru": "Ботаническая тропа Друбаза"
+  },
+  "type": "meadow",
+  "region": {
+   "lv": "Drubaza",
+   "en": "Drubaza",
+   "ru": "Друбаза"
+  },
+  "description": {
+   "lv": "Botānikas taka iepazīstina ar apkārtnes augu daudzveidību, kur zied plašas augu kopienas un aug retas sugas. Taka ved cauri zālājiem un pļavām, kur zied plašas augu kopienas un ligzdo putni.",
+   "en": "The botanical trail introduces the plant diversity of the area, where rich plant communities bloom and rare species grow. The trail crosses grasslands and meadows, where rich plant communities bloom and birds nest.",
+   "ru": "Ботаническая тропа знакомит с разнообразием растений окрестностей, где цветут богатые растительные сообщества и растут редкие виды. Тропа идёт через луга и травяные угодья, где цветут разнообразные растения и гнездятся птицы."
+  },
+  "lat": 57.0303,
+  "lng": 22.5951,
+  "image": "assets/photos/drubazu-botanikas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer"
+  ],
+  "bookPage": "58–61"
+ },
+ {
+  "id": "drusku-pilskalna-dabas-taka",
+  "name": {
+   "lv": "Drusku pilskalna dabas taka",
+   "en": "Druski Castle Hill Nature Trail",
+   "ru": "Природная тропа городища Друски"
+  },
+  "type": "peak",
+  "region": {
+   "lv": "Drusku pilskalns",
+   "en": "Drusku pilskalns",
+   "ru": "Городище Друски"
+  },
+  "description": {
+   "lv": "Taka ved uz Drusku pilskalnu — senās apdzīvotības vietu, no kuras paveras skats apkārtnes mežiem un laukiem. Maršruts ved uz pauguru vai pilskalnu, no kura paveras plašs skats apkārtnē.",
+   "en": "The trail climbs to Druski castle hill — an ancient settlement site — from where a view opens over the surrounding forests and fields. The route climbs to a hill or ancient castle hill, from where a wide view opens over the surroundings.",
+   "ru": "Тропа ведёт на городище Друски — место древнего поселения, с которого открывается вид на окружающие леса и поля. Маршрут ведёт на холм или городище, с которого открывается широкий вид на окрестности."
+  },
+  "lat": 57.5908,
+  "lng": 26.9266,
+  "image": "assets/photos/drusku-pilskalna-dabas-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "medium",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 30,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "62–63"
+ },
+ {
+  "id": "dulla-daukas-taka",
+  "name": {
+   "lv": "Dullā Daukas taka",
+   "en": "Silly Dauka Trail",
+   "ru": "Тропа Глупого Дауки"
+  },
+  "type": "forest",
+  "region": {
+   "lv": "Meņģele",
+   "en": "Meņģele",
+   "ru": "Менгеле"
+  },
+  "description": {
+   "lv": "Dabas parka „Ogres ieleja” teritorijā uz Meņģeles un Taurupes pagasta robežas izveidota taka, kas veltīta rakstnieka Sudrabu Edžus stāstam par zinātkāro zēnu Dullo Dauku un dzejnieka Imanta Ziedoņa radītajai pasauli. Taka vijas cauri mežam, kur var vērot vecas audzes, dižkokus un meža dzīvnieku pēdas.",
+   "en": "In Ogre Valley Nature Park on the border of Meņģele and Taurupe parishes, this trail is dedicated to the story of the inquisitive boy Silly Dauka by writer Sudrabus Edžus and the world created by poet Imants Ziedonis. The trail winds through the forest, where old stands, giant trees and traces of forest animals can be seen.",
+   "ru": "В природном парке «Долина Огре» на границе волостей Менгеле и Таурупе создана тропа, посвящённая истории любознательного мальчика Глупого Дауки писателя Судрабу Эдзуса и миру, созданному поэтом Имантом Зиедонисом. Тропа петляет через лес, где можно увидеть старые насаждения, могучие деревья и следы лесных животных."
+  },
+  "lat": 56.8058,
+  "lng": 25.4151,
+  "image": "assets/photos/dulla-daukas-taka.jpg",
+  "rating": 4.4,
+  "difficulty": "easy",
+  "trailLengthKm": 1.5,
+  "elevationGainM": 20,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "64–65"
+ },
+ {
+  "id": "dunikas-purva-taka",
+  "name": {
+   "lv": "Dunikas purva taka",
+   "en": "Dunika Bog Trail",
+   "ru": "Тропа болота Дуника"
+  },
+  "type": "bog",
+  "region": {
+   "lv": "Rucava",
+   "en": "Rucava",
+   "ru": "Руцава"
+  },
+  "description": {
+   "lv": "Taka ved cauri Dunikas purvam Rucavas novadā, kur purva ainavu papildina ezeriņi, purva priežu audzes un putnu dziedājums. Taka ved pa koka laipām cauri purvam, kur var vērot purva ainavu, ezeriņus un retus augus.",
+   "en": "The trail runs through Dunika Bog in Rucava parish, where the bog landscape is complemented by small lakes, bog pine stands and birdsong. The trail runs on wooden boardwalks through the bog, where you can see bog landscapes, small bog lakes and rare plants.",
+   "ru": "Тропа идёт через болото Дуника в волости Руцава, где болотный пейзаж дополняют озёрца, насаждения болотной сосны и пение птиц. Тропа идёт по деревянным настилам через болото, где можно увидеть болотистые пейзажи, болотные озёрца и редкие растения."
+  },
+  "lat": 56.03,
+  "lng": 21.08,
+  "image": "assets/photos/dunikas-purva-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "66–67"
+ },
+ {
+  "id": "erglu-klintu-pastaigu-taka",
+  "name": {
+   "lv": "Ērgļu klinšu pastaigu taka",
+   "en": "Eagle Cliffs Walking Trail",
+   "ru": "Пешеходная тропа Орлиных скал"
+  },
+  "type": "cliff",
+  "region": {
+   "lv": "Ērgļi",
+   "en": "Ērgļi",
+   "ru": "Эргли"
+  },
+  "description": {
+   "lv": "Taka ved gar Ērgļu klintīm, kur smilšakmens atsegumi paceļas virs apkārtnes un atklāj ielejas ainavu. Taka ved gar smilšakmens atsegumiem un klinšu sienām, kurās dažviet izveidojušās alas un nišas.",
+   "en": "The trail runs along the Eagle Cliffs, where sandstone outcrops rise above the surroundings and reveal the valley landscape. The trail runs along sandstone outcrops and cliff walls, with small caves and niches in places.",
+   "ru": "Тропа идёт вдоль Орлиных скал, где песчаниковые обнажения поднимаются над окрестностями и открывают пейзаж долины. Тропа идёт вдоль песчаниковых обнажений и скальных стен, в которых местами образовались небольшие пещеры и ниши."
+  },
+  "lat": 56.8962,
+  "lng": 25.6399,
+  "image": "assets/photos/erglu-klintu-pastaigu-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "medium",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 30,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "68–69"
+ },
+ {
+  "id": "evazu-dabas-taka",
+  "name": {
+   "lv": "Ēvažu dabas taka",
+   "en": "Ēvaži Nature Trail",
+   "ru": "Природная тропа Эважи"
+  },
+  "type": "trail",
+  "region": {
+   "lv": "Ēvaži",
+   "en": "Ēvaži",
+   "ru": "Эважи"
+  },
+  "description": {
+   "lv": "Ēvažu dabas taka ved cauri Kolkas pagasta mežainajai apkaimei, kur savijas meža takas, krūmi un vietējie stāsti. Labiekārtota pastaigu taka ar informācijas stendiem un atpūtas vietām, piemērota mierīgai iepazīšanās pastaigai.",
+   "en": "The Ēvaži nature trail runs through the wooded area of Kolka parish, where forest paths, shrubs and local stories intertwine. A developed walking trail with information boards and rest places, suitable for a calm exploratory walk.",
+   "ru": "Природная тропа Эважи проходит через лесные окрестности волости Колка, где переплетаются лесные тропы, кустарники и местные истории. Обустроенная пешеходная тропа с информационными стендами и местами отдыха, подходящая для спокойной прогулки."
+  },
+  "lat": 57.6804,
+  "lng": 22.5679,
+  "image": "assets/photos/evazu-dabas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "70–71"
+ },
+ {
+  "id": "garsenes-dabas-taka",
+  "name": {
+   "lv": "Gārsenes dabas taka",
+   "en": "Gārsene Nature Trail",
+   "ru": "Природная тропа Гарсене"
+  },
+  "type": "trail",
+  "region": {
+   "lv": "Gārsene",
+   "en": "Gārsene",
+   "ru": "Гарсене"
+  },
+  "description": {
+   "lv": "Taka ved cauri Gārsenes apkārtnes mežiem un laukiem, iepazīstinot ar vietējo dabas daudzveidību un apkārtnes vēsturi. Labiekārtota pastaigu taka ar informācijas stendiem un atpūtas vietām, piemērota mierīgai iepazīšanās pastaigai.",
+   "en": "The trail runs through the forests and fields around Gārsene, introducing the local nature diversity and history of the area. A developed walking trail with information boards and rest places, suitable for a calm exploratory walk.",
+   "ru": "Тропа проходит через леса и поля окрестностей Гарсене, знакомя с местным разнообразием природы и историей местности. Обустроенная пешеходная тропа с информационными стендами и местами отдыха, подходящая для спокойной прогулки."
+  },
+  "lat": 56.1015,
+  "lng": 25.8106,
+  "image": "assets/photos/garsenes-dabas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 3.0,
+  "elevationGainM": 15,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "72–75"
+ },
+ {
+  "id": "gutmanalas-apkartnes-taka",
+  "name": {
+   "lv": "Gūtmaņalas apkārtnes taka",
+   "en": "Gūtmaņala Surroundings Trail",
+   "ru": "Тропа окрестностей Гутманалы"
+  },
+  "type": "park",
+  "region": {
+   "lv": "Gūtmaņala",
+   "en": "Gūtmaņala",
+   "ru": "Гутманалы"
+  },
+  "description": {
+   "lv": "Taka ved apkārt Gūtmaņalas muižas apkārtnē Siguldas tuvumā, kur muižas vēsture un Siguldas apkārtnes ainava savijas ar pastaigu takām. Taka ved cauri muižas vai parka ainavā — pa alejām, ap sakoptiem dārziem un vēsturiskiem objektiem.",
+   "en": "The trail circles the area around Gūtmaņala manor near Sigulda, where manor history and the Sigulda landscape meet walking trails. The trail passes through a manor or park landscape — along alleys, tended gardens and historic sights.",
+   "ru": "Тропа идёт вокруг усадебных окрестностей Гутманалы рядом с Сигулдой, где усадебная история и пейзаж окрестностей Сигулды сочетаются с пешеходными тропами. Тропа идёт через усадебный или парковый пейзаж — по аллеям, ухоженным садам и историческим объектам."
+  },
+  "lat": 57.1759,
+  "lng": 24.8423,
+  "image": "assets/photos/gutmanalas-apkartnes-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "76–77"
+ },
+ {
+  "id": "ieriku-dzirnavu-dabas-taka",
+  "name": {
+   "lv": "Ieriķu dzirnavu dabas taka",
+   "en": "Ieriķi Mill Nature Trail",
+   "ru": "Природная тропа мельницы Иерихи"
+  },
+  "type": "river",
+  "region": {
+   "lv": "Ieriķi",
+   "en": "Ieriķi",
+   "ru": "Иерихи"
+  },
+  "description": {
+   "lv": "Taka ved pie Ieriķu dzirnavām, kur upes ūdens spēks vēsturiski darbinājis dzirnavas, un apkārtnes gravas un meži veido krāšņu ieleju. Taka seko upes krastam cauri mežainām gravām un līkumiem, kur upe veido krāčus un atsegumus.",
+   "en": "The trail leads to the Ieriķi mills, where the power of the river water historically drove the mill, and the surrounding gorges and forests form a magnificent valley. The trail follows the riverbank through wooded gorges and bends, where the river forms rapids and outcrops.",
+   "ru": "Тропа ведёт к мельницам Иерихи, где сила речной воды исторически приводила мельницу в движение, а окружающие овраги и леса образуют живописную долину. Тропа следует вдоль берега реки через лесистые овраги и излучины, где река образует пороги и обнажения."
+  },
+  "lat": 57.2066,
+  "lng": 25.166,
+  "image": "assets/photos/ieriku-dzirnavu-dabas-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 20,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "78–79"
+ },
+ {
+  "id": "jaunsventes-parka-un-sventes-ezera-takas",
+  "name": {
+   "lv": "Jaunsventes parka un Sventes ezera takas",
+   "en": "Jaunsvente Park and Svente Lake Trails",
+   "ru": "Тропы парка Яунсвенте и озера Свенте"
+  },
+  "type": "park",
+  "region": {
+   "lv": "Jaunsvente",
+   "en": "Jaunsvente",
+   "ru": "Яунсвенте"
+  },
+  "description": {
+   "lv": "Takas ved cauri Jaunsventes parku un gar Sventes ezera krastu, savienojot parka ainavu ar ezera ūdensputnu un krasta veģetāciju. Taka ved cauri muižas vai parka ainavā — pa alejām, ap sakoptiem dārziem un vēsturiskiem objektiem.",
+   "en": "Trails pass through Jaunsvente Park and along the shore of Svente Lake, linking the park landscape with the lake's waterbirds and shoreline vegetation. The trail passes through a manor or park landscape — along alleys, tended gardens and historic sights.",
+   "ru": "Тропы проходят через парк Яунсвенте и вдоль берега озера Свенте, соединяя парковый пейзаж с водоплавающими птицами и прибрежной растительностью озера. Тропа идёт через усадебный или парковый пейзаж — по аллеям, ухоженным садам и историческим объектам."
+  },
+  "lat": 55.9033,
+  "lng": 26.3762,
+  "image": "assets/photos/jaunsventes-parka-un-sventes-ezera-takas.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 3.0,
+  "elevationGainM": 15,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "80–81"
+ },
+ {
+  "id": "jelgavas-pilssalas-dabas-taka",
+  "name": {
+   "lv": "Jelgavas Pilssalas dabas taka un Pasta sala",
+   "en": "Jelgava Castle Island Nature Trail and Pasta Sala",
+   "ru": "Природная тропа Замкового острова Елгавы и Паста сала"
+  },
+  "type": "park",
+  "region": {
+   "lv": "Jelgava",
+   "en": "Jelgava",
+   "ru": "Елгава"
+  },
+  "description": {
+   "lv": "Taka ved pa Jelgavas pils salu un Pasta salu — vēsturisku salu ainavu pilsētas sirdī, kur pilij apkārt savijas dabas un pilsētas vēsture. Taka ved cauri muižas vai parka ainavā — pa alejām, ap sakoptiem dārziem un vēsturiskiem objektiem.",
+   "en": "The trail runs across Jelgava Castle Island and Pasta Sala — a historic island landscape in the heart of the city, where nature and city history intertwine around the castle. The trail passes through a manor or park landscape — along alleys, tended gardens and historic sights.",
+   "ru": "Тропа идёт по Замковому острову Елгавы и Паста сала — историческому островному пейзажу в сердце города, где природа и городская история переплетаются вокруг замка. Тропа идёт через усадебный или парковый пейзаж — по аллеям, ухоженным садам и историческим объектам."
+  },
+  "lat": 56.649,
+  "lng": 23.747,
+  "image": "assets/photos/jelgavas-pilssalas-dabas-taka.jpg",
+  "rating": 4.4,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "82–83"
+ },
+ {
+  "id": "kaltenes-putnu-taka",
+  "name": {
+   "lv": "Kaltenes putnu taka",
+   "en": "Kaltene Bird Trail",
+   "ru": "Птичья тропа Калтене"
+  },
+  "type": "meadow",
+  "region": {
+   "lv": "Kaltene",
+   "en": "Kaltene",
+   "ru": "Калтене"
+  },
+  "description": {
+   "lv": "Putnu taka Kaltenē ved apkārt putnu vērošanas vietām, kur pavasara un rudens gājienu laikā var vērot migrējošus putnus un mitrāju ainavu. Taka ved cauri zālājiem un pļavām, kur zied plašas augu kopienas un ligzdo putni.",
+   "en": "The Kaltene bird trail circles birdwatching spots, where during spring and autumn migration you can watch migrating birds and wetland landscapes. The trail crosses grasslands and meadows, where rich plant communities bloom and birds nest.",
+   "ru": "Птичья тропа в Калтене идёт вокруг мест наблюдения за птицами, где во время весенних и осенних миграций можно наблюдать перелётных птиц и ландшафт водно-болотных угодий. Тропа идёт через луга и травяные угодья, где цветут разнообразные растения и гнездятся птицы."
+  },
+  "lat": 57.4474,
+  "lng": 22.8961,
+  "image": "assets/photos/kaltenes-putnu-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "84–85"
+ },
+ {
+  "id": "kaniera-ezera-niedru-taka",
+  "name": {
+   "lv": "Kaņiera ezera niedru taka",
+   "en": "Kaņieris Lake Reed Trail",
+   "ru": "Тропа камышей озера Каниерс"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Kaņieris",
+   "en": "Kaņieris",
+   "ru": "Каниерс"
+  },
+  "description": {
+   "lv": "Taka ved gar Kaņiera ezera niedru audzēm, kur ūdensputni un zivis veido īpašu ezerkrasta dzīvību. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "The trail runs along the reed beds of Kaņieris Lake, where waterbirds and fish create a special lakeside life. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Тропа идёт вдоль зарослей камыша озера Каниерс, где водоплавающие птицы и рыбы создают особую приозёрную жизнь. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 57.0017,
+  "lng": 23.4559,
+  "image": "assets/photos/kaniera-ezera-niedru-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "86–89"
+ },
+ {
+  "id": "kaniera-pilskalna-taka",
+  "name": {
+   "lv": "Kaņiera pilskalna taka",
+   "en": "Kaņieris Castle Hill Trail",
+   "ru": "Тропа городища Каниерс"
+  },
+  "type": "peak",
+  "region": {
+   "lv": "Kaņieris",
+   "en": "Kaņieris",
+   "ru": "Каниерс"
+  },
+  "description": {
+   "lv": "Taka ved uz Kaņiera pilskalnu, no kura paveras skats uz Kaņiera ezeru un apkārtnes mežaino ainavu. Maršruts ved uz pauguru vai pilskalnu, no kura paveras plašs skats apkārtnē.",
+   "en": "The trail climbs to Kaņieris castle hill, from where a view opens over Kaņieris Lake and the surrounding wooded landscape. The route climbs to a hill or ancient castle hill, from where a wide view opens over the surroundings.",
+   "ru": "Тропа ведёт на городище Каниерс, с которого открывается вид на озеро Каниерс и окружающий лесной пейзаж. Маршрут ведёт на холм или городище, с которого открывается широкий вид на окрестности."
+  },
+  "lat": 57.0017,
+  "lng": 23.4559,
+  "image": "assets/photos/kaniera-pilskalna-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 1.5,
+  "elevationGainM": 20,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "90–91"
+ },
+ {
+  "id": "kokneses-dabas-taka",
+  "name": {
+   "lv": "Kokneses dabas taka",
+   "en": "Koknese Nature Trail",
+   "ru": "Природная тропа Кокнесе"
+  },
+  "type": "trail",
+  "region": {
+   "lv": "Koknese",
+   "en": "Koknese",
+   "ru": "Кокнесе"
+  },
+  "description": {
+   "lv": "Taka ved cauri Kokneses apkārtnes mežiem un laukiem, iepazīstinot ar vietējo dabu un apkārtnes vēsturi. Labiekārtota pastaigu taka ar informācijas stendiem un atpūtas vietām, piemērota mierīgai iepazīšanās pastaigai.",
+   "en": "The trail runs through the forests and fields around Koknese, introducing the local nature and history of the area. A developed walking trail with information boards and rest places, suitable for a calm exploratory walk.",
+   "ru": "Тропа проходит через леса и поля окрестностей Кокнесе, знакомя с местной природой и историей местности. Обустроенная пешеходная тропа с информационными стендами и местами отдыха, подходящая для спокойной прогулки."
+  },
+  "lat": 56.6494,
+  "lng": 25.4369,
+  "image": "assets/photos/kokneses-dabas-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 3.0,
+  "elevationGainM": 15,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "92–93"
+ },
+ {
+  "id": "koksu-ezeru-dabas-taka",
+  "name": {
+   "lv": "Kokšu ezeru dabas taka",
+   "en": "Kokši Lakes Nature Trail",
+   "ru": "Природная тропа озёр Кокши"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Kokši",
+   "en": "Kokši",
+   "ru": "Кокши"
+  },
+  "description": {
+   "lv": "Taka ved gar Kokšu ezeru krastiem, kur ezeri, meži un apkārtnes ainava veido klusu, mitrāju bagātu apvidu. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "The trail runs along the shores of the Kokši lakes, where lakes, forests and the surrounding landscape form a quiet, wetland-rich area. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Тропа идёт вдоль берегов озёр Кокши, где озёра, леса и окружающий пейзаж образуют тихую, богатую водно-болотными угодьями местность. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 57.6748,
+  "lng": 26.0671,
+  "image": "assets/photos/koksu-ezeru-dabas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "94–95"
+ },
+ {
+  "id": "kolkas-priezu-taka",
+  "name": {
+   "lv": "Kolkas priežu taka",
+   "en": "Kolka Pine Forest Trail",
+   "ru": "Тропа сосен Колки"
+  },
+  "type": "forest",
+  "region": {
+   "lv": "Kolka",
+   "en": "Kolka",
+   "ru": "Колка"
+  },
+  "description": {
+   "lv": "Taka ved cauri Kolkas priežu audzēm — vēju pūstam, īpaši aizsargājamam mežam pie jūras, kur priežu stumbri noliecas pret vēju. Taka vijas cauri mežam, kur var vērot vecas audzes, dižkokus un meža dzīvnieku pēdas.",
+   "en": "The trail runs through the Kolka pine stands — a specially protected, wind-shaped forest by the sea, where pine trunks lean against the wind. The trail winds through the forest, where old stands, giant trees and traces of forest animals can be seen.",
+   "ru": "Тропа идёт через сосновые насаждения Колки — особо охраняемый, выработанный ветром лес у моря, где сосновые стволы наклонены против ветра. Тропа петляет через лес, где можно увидеть старые насаждения, могучие деревья и следы лесных животных."
+  },
+  "lat": 57.7466,
+  "lng": 22.5895,
+  "image": "assets/photos/kolkas-priezu-taka.jpg",
+  "rating": 4.4,
+  "difficulty": "easy",
+  "trailLengthKm": 3.0,
+  "elevationGainM": 15,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "96–97"
+ },
+ {
+  "id": "kubeseles-dabas-un-vestures-taka",
+  "name": {
+   "lv": "Kubeseles dabas un vēstures taka",
+   "en": "Kubesele Nature and History Trail",
+   "ru": "Природная и историческая тропа Кубеселе"
+  },
+  "type": "trail",
+  "region": {
+   "lv": "Kubesele",
+   "en": "Kubesele",
+   "ru": "Кубеселе"
+  },
+  "description": {
+   "lv": "Dabas un vēstures taka Kubeselē savieno apkārtnes dabu ar vēstures liecībām, vedot cauri mežainajai apkaimei un tās senajām vietām. Labiekārtota pastaigu taka ar informācijas stendiem un atpūtas vietām, piemērota mierīgai iepazīšanās pastaigai.",
+   "en": "The Kubesele nature and history trail connects the local nature with historical remains, running through the wooded area and its ancient sites. A developed walking trail with information boards and rest places, suitable for a calm exploratory walk.",
+   "ru": "Природная и историческая тропа в Кубеселе соединяет местную природу с историческими памятниками, проходя через лесные окрестности и их древние места. Обустроенная пешеходная тропа с информационными стендами и местами отдыха, подходящая для спокойной прогулки."
+  },
+  "lat": 57.1636,
+  "lng": 24.7682,
+  "image": "assets/photos/kubeseles-dabas-un-vestures-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "98–99"
+ },
+ {
+  "id": "kirbizu-meza-taka",
+  "name": {
+   "lv": "Ķirbižu meža taka",
+   "en": "Ķirbiži Forest Trail",
+   "ru": "Лесная тропа Кирбижи"
+  },
+  "type": "forest",
+  "region": {
+   "lv": "Ķirbiži",
+   "en": "Ķirbiži",
+   "ru": "Кирбижи"
+  },
+  "description": {
+   "lv": "Taka ved cauri Ķirbižu mežam, kur var vērot apkārtnes augu un dzīvnieku daudzveidību klusā meža ainavā. Taka vijas cauri mežam, kur var vērot vecas audzes, dižkokus un meža dzīvnieku pēdas.",
+   "en": "The trail runs through the Ķirbiži forest, where the plant and animal diversity of the area can be observed in a quiet forest landscape. The trail winds through the forest, where old stands, giant trees and traces of forest animals can be seen.",
+   "ru": "Тропа идёт через лес Кирбижи, где можно увидеть разнообразие растений и животных окрестностей в тихом лесном пейзаже. Тропа петляет через лес, где можно увидеть старые насаждения, могучие деревья и следы лесных животных."
+  },
+  "lat": 57.6505,
+  "lng": 24.4914,
+  "image": "assets/photos/kirbizu-meza-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "100–101"
+ },
+ {
+  "id": "lacupites-dendrarijs-un-dabas-taka",
+  "name": {
+   "lv": "Lāčupītes dendrārijs un dabas taka",
+   "en": "Lāčupīte Dendrarium and Nature Trail",
+   "ru": "Дендрарий и природная тропа Лачупите"
+  },
+  "type": "park",
+  "region": {
+   "lv": "Lāčupīte",
+   "en": "Lāčupīte",
+   "ru": "Лачупите"
+  },
+  "description": {
+   "lv": "Dendrārija un dabas taka ved cauri Lāčupītes apkārtnes mežam, kur dažādu koku un krūmu audzes papildina apkārtnes dabas ainavu. Taka ved cauri muižas vai parka ainavā — pa alejām, ap sakoptiem dārziem un vēsturiskiem objektiem.",
+   "en": "The dendrarium and nature trail runs through the forest around Lāčupīte, where stands of various trees and shrubs complement the local natural landscape. The trail passes through a manor or park landscape — along alleys, tended gardens and historic sights.",
+   "ru": "Дендрарий и природная тропа проходят через лес окрестностей Лачупите, где насаждения различных деревьев и кустарников дополняют местный природный пейзаж. Тропа идёт через усадебный или парковый пейзаж — по аллеям, ухоженным садам и историческим объектам."
+  },
+  "lat": 57.2245,
+  "lng": 26.6182,
+  "image": "assets/photos/lacupites-dendrarijs-un-dabas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "102–103"
+ },
+ {
+  "id": "licu-langus-dabas-taka",
+  "name": {
+   "lv": "Līču-Laņģu dabas taka",
+   "en": "Līči-Laņģi Nature Trail",
+   "ru": "Природная тропа Личи-Лањи"
+  },
+  "type": "trail",
+  "region": {
+   "lv": "Līči",
+   "en": "Līči",
+   "ru": "Личи"
+  },
+  "description": {
+   "lv": "Taka ved cauri Līču-Laņģu apkaimei, kur meži, lauki un vietējie stāsti veido mierīgu pastaigu ainavu. Labiekārtota pastaigu taka ar informācijas stendiem un atpūtas vietām, piemērota mierīgai iepazīšanās pastaigai.",
+   "en": "The trail runs through the Līči-Laņģi area, where forests, fields and local stories form a calm walking landscape. A developed walking trail with information boards and rest places, suitable for a calm exploratory walk.",
+   "ru": "Тропа проходит через окрестности Личи-Лањи, где леса, поля и местные истории образуют спокойный пейзаж для прогулок. Обустроенная пешеходная тропа с информационными стендами и местами отдыха, подходящая для спокойной прогулки."
+  },
+  "lat": 57.1786,
+  "lng": 22.42,
+  "image": "assets/photos/licu-langus-dabas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "104–105"
+ },
+ {
+  "id": "lidumu-karjera-taka",
+  "name": {
+   "lv": "Līdumu karjera taka",
+   "en": "Līdumi Quarry Trail",
+   "ru": "Тропа карьера Лидуми"
+  },
+  "type": "trail",
+  "region": {
+   "lv": "Līdumi",
+   "en": "Līdumi",
+   "ru": "Лидуми"
+  },
+  "description": {
+   "lv": "Taka ved apkārt Līdumu karjeram, kur bijušā izrakumu bedre veido īpašu ainavu ar krastiem, ūdeni un apkārtnes mežu. Labiekārtota pastaigu taka ar informācijas stendiem un atpūtas vietām, piemērota mierīgai iepazīšanās pastaigai.",
+   "en": "The trail circles the Līdumi quarry, where the former excavation pit forms a special landscape with banks, water and the surrounding forest. A developed walking trail with information boards and rest places, suitable for a calm exploratory walk.",
+   "ru": "Тропа идёт вокруг карьера Лидуми, где бывшая выработка образует особый пейзаж с берегами, водой и окружающим лесом. Обустроенная пешеходная тропа с информационными стендами и местами отдыха, подходящая для спокойной прогулки."
+  },
+  "lat": 56.5608,
+  "lng": 23.2392,
+  "image": "assets/photos/lidumu-karjera-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "106–107"
+ },
+ {
+  "id": "liela-kemeru-tirela-laipa",
+  "name": {
+   "lv": "Lielā Ķemeru tīreļa laipa",
+   "en": "Great Ķemeri Bog Boardwalk",
+   "ru": "Настил Большого болота Кемер"
+  },
+  "type": "bog",
+  "region": {
+   "lv": "Ķemeri",
+   "en": "Ķemeri",
+   "ru": "Кемер"
+  },
+  "description": {
+   "lv": "Koka laipa ved cauri augstajam purvam, kas ir apmēram 8000 gadu vecs. Laipa veido divus apļus — mazais ir 1,4 km, lielais 3,4 km garš, un lielajā aplī ir skatu tornis, no kura paveras skats uz purva ezeriņu tūkstošiem. Taka ved pa koka laipām cauri purvam, kur var vērot purva ainavu, ezeriņus un retus augus.",
+   "en": "A wooden boardwalk crosses a raised bog about 8,000 years old. The boardwalk forms two loops — the small one is 1.4 km and the large one 3.4 km — with a viewing tower on the large loop, from which thousands of bog lakes are visible. The trail runs on wooden boardwalks through the bog, where you can see bog landscapes, small bog lakes and rare plants.",
+   "ru": "Деревянный настил ведёт через верховое болото, которому около 8000 лет. Настил образует два круга — малый длиной 1,4 км, большой — 3,4 км, а на большом круге есть смотровая башня, с которой видны тысячи болотных озёрок. Тропа идёт по деревянным настилам через болото, где можно увидеть болотистые пейзажи, болотные озёрца и редкие растения."
+  },
+  "lat": 56.9125,
+  "lng": 23.459,
+  "image": "assets/photos/liela-kemeru-tirela-laipa.jpg",
+  "rating": 4.8,
+  "difficulty": "easy",
+  "trailLengthKm": 3.4,
+  "elevationGainM": 10,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "108–109"
+ },
+ {
+  "id": "lielo-kangaru-dabas-taka",
+  "name": {
+   "lv": "Lielo Kangaru dabas taka",
+   "en": "Great Kangari Nature Trail",
+   "ru": "Природная тропа Больших Кангаров"
+  },
+  "type": "peak",
+  "region": {
+   "lv": "Lielie Kangari",
+   "en": "Lielie Kangari",
+   "ru": "Большие Кангары"
+  },
+  "description": {
+   "lv": "Taka ved pa Lielo Kangaru — pauguru virkni, kas ir viena no Latvijas augstākajām paugurainēm, kur no pauguru virsotnēm paveras skati apkārtnes ainavā. Maršruts ved uz pauguru vai pilskalnu, no kura paveras plašs skats apkārtnē.",
+   "en": "The trail runs along the Great Kangari — a chain of hills, one of the highest hill ridges in Latvia, from whose tops views open over the surrounding landscape. The route climbs to a hill or ancient castle hill, from where a wide view opens over the surroundings.",
+   "ru": "Тропа идёт по Большим Кангарам — цепи холмов, одной из самых высоких возвышенностей Латвии, с вершин которых открываются виды на окружающий пейзаж. Маршрут ведёт на холм или городище, с которого открывается широкий вид на окрестности."
+  },
+  "lat": 56.87,
+  "lng": 24.58,
+  "image": "assets/photos/lielo-kangaru-dabas-taka.jpg",
+  "rating": 4.4,
+  "difficulty": "medium",
+  "trailLengthKm": 4.0,
+  "elevationGainM": 60,
+  "durationHours": 2.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "110–111"
+ },
+ {
+  "id": "liepajas-ezera-zirgu-salas-taka",
+  "name": {
+   "lv": "Liepājas ezera Zirgu salas taka",
+   "en": "Liepāja Lake Horse Island Trail",
+   "ru": "Тропа острова Лошадей озера Лиепаи"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Liepājas ezers",
+   "en": "Liepājas ezers",
+   "ru": "Озеро Лиепаи"
+  },
+  "description": {
+   "lv": "Taka ved apkārt Zirgu salai Liepājas ezerā, kur ezera ainavu papildina saliņu veģetācija un ūdensputnu dzīve. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "The trail runs around Horse Island in Liepāja Lake, where the lake landscape is complemented by the island's vegetation and waterbird life. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Тропа идёт вокруг острова Лошадей в озере Лиепаи, где озерный пейзаж дополняют растительность острова и жизнь водоплавающих птиц. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 56.51,
+  "lng": 21.01,
+  "image": "assets/photos/liepajas-ezera-zirgu-salas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "112–113"
+ },
+ {
+  "id": "ligatnes-dabas-takas",
+  "name": {
+   "lv": "Līgatnes dabas takas",
+   "en": "Līgatne Nature Trails",
+   "ru": "Природные тропы Лигатне"
+  },
+  "type": "forest",
+  "region": {
+   "lv": "Līgatne",
+   "en": "Līgatne",
+   "ru": "Лигатне"
+  },
+  "description": {
+   "lv": "Līgatnes dabas takas dibinātas 1975. gadā Gaujas Nacionālā parka teritorijā. Apmēram 5 km garajās takās var vērot Latvijas savvaļas dzīvniekus to dabiskajā vidē, kā arī Gaujas senlejas gravas un paugurus. Taka vijas cauri mežam, kur var vērot vecas audzes, dižkokus un meža dzīvnieku pēdas.",
+   "en": "Līgatne Nature Trails were founded in 1975 in Gauja National Park. Along roughly 5 km of trails you can observe Latvia's wild animals in their natural habitat, as well as the gorges and hills of the ancient Gauja valley. The trail winds through the forest, where old stands, giant trees and traces of forest animals can be seen.",
+   "ru": "Природные тропы Лигатне были основаны в 1975 году в Гауйском национальном парке. На примерно 5 км троп можно наблюдать диких животных Латвии в естественной среде, а также овраги и холмы древней долины Гауи. Тропа петляет через лес, где можно увидеть старые насаждения, могучие деревья и следы лесных животных."
+  },
+  "lat": 57.2483,
+  "lng": 25.0153,
+  "image": "assets/photos/ligatnes-dabas-takas.jpg",
+  "rating": 4.8,
+  "difficulty": "medium",
+  "trailLengthKm": 5.0,
+  "elevationGainM": 80,
+  "durationHours": 3.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "114–115"
+ },
+ {
+  "id": "ligatnes-upes-dabas-taka",
+  "name": {
+   "lv": "Līgatnes upes dabas taka",
+   "en": "Līgatne River Nature Trail",
+   "ru": "Природная тропа реки Лигатне"
+  },
+  "type": "river",
+  "region": {
+   "lv": "Līgatne",
+   "en": "Līgatne",
+   "ru": "Лигатне"
+  },
+  "description": {
+   "lv": "Taka seko Līgatnes upei cauri mežainajai ielejai, kur upes krasti un apkārtnes augi mainās līdz ar gadalaikiem. Taka seko upes krastam cauri mežainām gravām un līkumiem, kur upe veido krāčus un atsegumus.",
+   "en": "The trail follows the Līgatne river through a wooded valley, where the riverbanks and surrounding plants change with the seasons. The trail follows the riverbank through wooded gorges and bends, where the river forms rapids and outcrops.",
+   "ru": "Тропа следует за рекой Лигатне через лесную долину, где берега реки и окружающие растения меняются с сезонами. Тропа следует вдоль берега реки через лесистые овраги и излучины, где река образует пороги и обнажения."
+  },
+  "lat": 57.24,
+  "lng": 25.02,
+  "image": "assets/photos/ligatnes-upes-dabas-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 3.0,
+  "elevationGainM": 20,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "116–117"
+ },
+ {
+  "id": "limbazu-lielezera-dabas-taka",
+  "name": {
+   "lv": "Limbažu Lielezera dabas taka",
+   "en": "Limbaži Great Lake Nature Trail",
+   "ru": "Природная тропа Большого озера Лимбажи"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Limbaži",
+   "en": "Limbaži",
+   "ru": "Лимбажи"
+  },
+  "description": {
+   "lv": "Taka ved gar Limbažu Lielezera krastu, kur ezera ainavu papildina apkārtnes meži un vēsturiskās vietas. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "The trail runs along the shore of Limbaži Great Lake, where the lake landscape is complemented by the surrounding forests and historic sites. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Тропа идёт вдоль берега Большого озера Лимбажи, где озерный пейзаж дополняют окружающие леса и исторические места. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 57.5147,
+  "lng": 24.7132,
+  "image": "assets/photos/limbazu-lielezera-dabas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "118–119"
+ },
+ {
+  "id": "lojas-iepazisanas-taka",
+  "name": {
+   "lv": "Lojas iepazīšanas taka",
+   "en": "Lode Discovery Trail",
+   "ru": "Познавательная тропа Лоде"
+  },
+  "type": "trail",
+  "region": {
+   "lv": "Lojas",
+   "en": "Lojas",
+   "ru": "Лоде"
+  },
+  "description": {
+   "lv": "Iepazīšanas taka ved cauri Lojas apkārtnes mežam un laukiem, iepazīstinot ar vietējo dabu un apkārtnes vēsturi. Labiekārtota pastaigu taka ar informācijas stendiem un atpūtas vietām, piemērota mierīgai iepazīšanās pastaigai.",
+   "en": "The discovery trail runs through the forest and fields around Lode, introducing the local nature and history of the area. A developed walking trail with information boards and rest places, suitable for a calm exploratory walk.",
+   "ru": "Познавательная тропа проходит через лес и поля окрестностей Лоде, знакомя с местной природой и историей местности. Обустроенная пешеходная тропа с информационными стендами и местами отдыха, подходящая для спокойной прогулки."
+  },
+  "lat": 57.137,
+  "lng": 24.6845,
+  "image": "assets/photos/lojas-iepazisanas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "120–121"
+ },
+ {
+  "id": "lustindruvas-taka",
+  "name": {
+   "lv": "Lustiņdruvas taka",
+   "en": "Lustiņdruva Trail",
+   "ru": "Тропа Люстиндрува"
+  },
+  "type": "forest",
+  "region": {
+   "lv": "Kārķi",
+   "en": "Kārķi",
+   "ru": "Карки"
+  },
+  "description": {
+   "lv": "Lustiņdruva atrodas Valkas novada Kārķu pagastā, blakus pagasta centram — Ķires labajā krastā. Vēsturiski šī vieta jau muižas laikos bijusi domāta kā atpūtas mežs, un šeit izveidota interesanta dabas taka, kurā savijas dabas izziņa un rotaļīgi vides objekti. Taka vijas cauri mežam, kur var vērot vecas audzes, dižkokus un meža dzīvnieku pēdas.",
+   "en": "Lustiņdruva is in Kārķi parish, Valka Municipality, next to the parish centre on the right bank of the Ķīre river. Historically this place was already used as a recreation forest in manor times, and here an interesting nature trail was created, combining nature discovery with playful environmental objects. The trail winds through the forest, where old stands, giant trees and traces of forest animals can be seen.",
+   "ru": "Люстиндрува находится в волости Карки, Валькский край, рядом с центром волости — на правом берегу реки Кире. Исторически это место уже в усадебные времена использовалось как рекреационный лес, и здесь создана интересная природная тропа, сочетающая познание природы с игровыми экологическими объектами. Тропа петляет через лес, где можно увидеть старые насаждения, могучие деревья и следы лесных животных."
+  },
+  "lat": 57.8167,
+  "lng": 25.6086,
+  "image": "assets/photos/lustindruvas-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 1.0,
+  "elevationGainM": 10,
+  "durationHours": 0.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "122–123"
+ },
+ {
+  "id": "malpils-dabas-taka",
+  "name": {
+   "lv": "Mālpils dabas taka",
+   "en": "Mālpils Nature Trail",
+   "ru": "Природная тропа Мальпилс"
+  },
+  "type": "trail",
+  "region": {
+   "lv": "Mālpils",
+   "en": "Mālpils",
+   "ru": "Мальпилс"
+  },
+  "description": {
+   "lv": "Taka ved cauri Mālpils apkārtnes mežiem un laukiem, iepazīstinot ar vietējo dabu un apkārtnes vēsturi. Labiekārtota pastaigu taka ar informācijas stendiem un atpūtas vietām, piemērota mierīgai iepazīšanās pastaigai.",
+   "en": "The trail runs through the forests and fields around Mālpils, introducing the local nature and history of the area. A developed walking trail with information boards and rest places, suitable for a calm exploratory walk.",
+   "ru": "Тропа проходит через леса и поля окрестностей Мальпилс, знакомя с местной природой и историей местности. Обустроенная пешеходная тропа с информационными стендами и местами отдыха, подходящая для спокойной прогулки."
+  },
+  "lat": 57.0158,
+  "lng": 24.9487,
+  "image": "assets/photos/malpils-dabas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "124–125"
+ },
+ {
+  "id": "mangalsalas-pastaigu-takas",
+  "name": {
+   "lv": "Mangaļsalas pastaigu takas",
+   "en": "Mangalsala Walking Trails",
+   "ru": "Пешеходные тропы Мангалы"
+  },
+  "type": "park",
+  "region": {
+   "lv": "Mangaļsala",
+   "en": "Mangaļsala",
+   "ru": "Мангалы"
+  },
+  "description": {
+   "lv": "Pastaigu takas ved cauri Mangaļsalas parkam Rīgā, kur Daugavas krasta ainava savijas ar pilsētas parka alejas un atpūtas vietām. Taka ved cauri muižas vai parka ainavā — pa alejām, ap sakoptiem dārziem un vēsturiskiem objektiem.",
+   "en": "Walking trails run through Mangalsala Park in Riga, where the Daugava riverside landscape meets park alleys and recreation spots in the city. The trail passes through a manor or park landscape — along alleys, tended gardens and historic sights.",
+   "ru": "Пешеходные тропы идут через парк Мангалы в Риге, где прибрежный пейзаж Даугавы сочетается с городскими парковыми аллеями и местами отдыха. Тропа идёт через усадебный или парковый пейзаж — по аллеям, ухоженным садам и историческим объектам."
+  },
+  "lat": 57.0511,
+  "lng": 24.063,
+  "image": "assets/photos/mangalsalas-pastaigu-takas.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "126–129"
+ },
+ {
+  "id": "marinzejas-muizas-un-ezera-taka",
+  "name": {
+   "lv": "Marinzejas muižas un ezera taka",
+   "en": "Marinzeja Manor and Lake Trail",
+   "ru": "Тропа усадьбы и озера Маринзейя"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Marinzeja",
+   "en": "Marinzeja",
+   "ru": "Маринзейя"
+  },
+  "description": {
+   "lv": "Taka savieno Marinzejas muižas apkārtni ar ezeru, kur muižas vēsture un ezerkrasta ainava papildina viena otru. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "The trail connects the Marinzeja manor area with the lake, where manor history and the lakeside landscape complement each other. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Тропа соединяет окрестности усадьбы Маринзейя с озером, где усадебная история и приозёрный пейзаж дополняют друг друга. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 56.5587,
+  "lng": 26.3814,
+  "image": "assets/photos/marinzejas-muizas-un-ezera-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "130–131"
+ },
+ {
+  "id": "markovas-pilskalns-un-izcinu-taka",
+  "name": {
+   "lv": "Markovas pilskalns un izziņu taka",
+   "en": "Markova Castle Hill and Discovery Trail",
+   "ru": "Городище Маркова и познавательная тропа"
+  },
+  "type": "peak",
+  "region": {
+   "lv": "Markova",
+   "en": "Markova",
+   "ru": "Маркова"
+  },
+  "description": {
+   "lv": "Taka ved uz Markovas pilskalnu un tā apkārtni, kur senās apdzīvotības vietas un apkārtnes ainava iepazīstināmi stendos un takas maršrutā. Maršruts ved uz pauguru vai pilskalnu, no kura paveras plašs skats apkārtnē.",
+   "en": "The trail climbs to Markova castle hill and its surroundings, where ancient settlement sites and the local landscape are introduced by boards and the trail route. The route climbs to a hill or ancient castle hill, from where a wide view opens over the surroundings.",
+   "ru": "Тропа ведёт на городище Маркова и в его окрестности, где места древнего поселения и местный пейзаж представлены на стендах и маршруте тропы. Маршрут ведёт на холм или городище, с которого открывается широкий вид на окрестности."
+  },
+  "lat": 55.9212,
+  "lng": 26.8923,
+  "image": "assets/photos/markovas-pilskalns-un-izcinu-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 20,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "132–133"
+ },
+ {
+  "id": "mednieku-speka-taka",
+  "name": {
+   "lv": "Mednieku spēka taka",
+   "en": "Hunters' Strength Trail",
+   "ru": "Тропа силы охотников"
+  },
+  "type": "trail",
+  "region": {
+   "lv": "Mednieki",
+   "en": "Mednieki",
+   "ru": "Медниеки"
+  },
+  "description": {
+   "lv": "Taka ved cauri Mednieku apkaimes mežiem un laukiem, iepazīstinot ar vietējo dabu un apkārtnes vēsturi. Labiekārtota pastaigu taka ar informācijas stendiem un atpūtas vietām, piemērota mierīgai iepazīšanās pastaigai.",
+   "en": "The trail runs through the forests and fields around Mednieki, introducing the local nature and history of the area. A developed walking trail with information boards and rest places, suitable for a calm exploratory walk.",
+   "ru": "Тропа проходит через леса и поля окрестностей Медниеки, знакомя с местной природой и историей местности. Обустроенная пешеходная тропа с информационными стендами и местами отдыха, подходящая для спокойной прогулки."
+  },
+  "lat": 55.7142,
+  "lng": 26.3792,
+  "image": "assets/photos/mednieku-speka-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "134–135"
+ },
+ {
+  "id": "melna-ezera-purva-taka",
+  "name": {
+   "lv": "Melnā ezera purva taka",
+   "en": "Black Lake Bog Trail",
+   "ru": "Тропа Чёрного озера"
+  },
+  "type": "bog",
+  "region": {
+   "lv": "Melnā ezera purvs",
+   "en": "Melnā ezera purvs",
+   "ru": "Болото Чёрное озеро"
+  },
+  "description": {
+   "lv": "Melnā ezera purva taka ved cauri dabas liegumam „Melnā ezera purvs” Olaines novadā, kas ir Cenas tīreļa ziemeļaustrumu daļa, un ļauj iepazīt noslēpumaino Melno ezeru un vairākus citus purva ezeriņus. Taka ved pa koka laipām cauri purvam, kur var vērot purva ainavu, ezeriņus un retus augus.",
+   "en": "The Black Lake Bog Trail runs through the “Black Lake Bog” nature reserve in Olaine parish, in the north-eastern part of the Cena bog, and lets you get to know the mysterious Black Lake and several other bog lakes. The trail runs on wooden boardwalks through the bog, where you can see bog landscapes, small bog lakes and rare plants.",
+   "ru": "Тропа Чёрного озера проходит через природный резерват «Болото Чёрное озеро» в волости Олайне, в северо-восточной части болота Цена, и позволяет познакомиться с загадочным Чёрным озером и несколькими другими болотными озёрцами. Тропа идёт по деревянным настилам через болото, где можно увидеть болотистые пейзажи, болотные озёрца и редкие растения."
+  },
+  "lat": 56.8384721,
+  "lng": 23.9495138,
+  "image": "assets/photos/melna-ezera-purva-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "136–137"
+ },
+ {
+  "id": "mezotnes-dabas-taka",
+  "name": {
+   "lv": "Mežotnes dabas taka",
+   "en": "Mežotne Nature Trail",
+   "ru": "Природная тропа Мезотне"
+  },
+  "type": "park",
+  "region": {
+   "lv": "Mežotne",
+   "en": "Mežotne",
+   "ru": "Мезотне"
+  },
+  "description": {
+   "lv": "Taka ved cauri Mežotnes apkārtnes parku un mežu ainavā, kur muižas vēsture savijas ar apkārtnes dabu. Taka ved cauri muižas vai parka ainavā — pa alejām, ap sakoptiem dārziem un vēsturiskiem objektiem.",
+   "en": "The trail runs through the park and forest landscape around Mežotne, where manor history meets the local nature. The trail passes through a manor or park landscape — along alleys, tended gardens and historic sights.",
+   "ru": "Тропа идёт через парковый и лесной пейзаж окрестностей Мезотне, где усадебная история сочетается с местной природой. Тропа идёт через усадебный или парковый пейзаж — по аллеям, ухоженным садам и историческим объектам."
+  },
+  "lat": 56.4401,
+  "lng": 24.0544,
+  "image": "assets/photos/mezotnes-dabas-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "138–139"
+ },
+ {
+  "id": "milestibas-taka-viesite",
+  "name": {
+   "lv": "Mīlestības taka Viesītē",
+   "en": "Love Trail in Viesīte",
+   "ru": "Тропа любви в Виесите"
+  },
+  "type": "trail",
+  "region": {
+   "lv": "Viesīte",
+   "en": "Viesīte",
+   "ru": "Виесите"
+  },
+  "description": {
+   "lv": "Īsa Mīlestības taka Viesītē ved cauri pilsētas tuvumā esošajai apkaimei, kur pastaiga savijas ar vietējiem stāstiem un apkārtnes dabu. Labiekārtota pastaigu taka ar informācijas stendiem un atpūtas vietām, piemērota mierīgai iepazīšanās pastaigai.",
+   "en": "The short Love Trail in Viesīte runs through the area near the town, where a walk combines with local stories and the surrounding nature. A developed walking trail with information boards and rest places, suitable for a calm exploratory walk.",
+   "ru": "Короткая Тропа любви в Виесите идёт через окрестности города, где прогулка сочетается с местными историями и окружающей природой. Обустроенная пешеходная тропа с информационными стендами и местами отдыха, подходящая для спокойной прогулки."
+  },
+  "lat": 56.3457,
+  "lng": 25.5572,
+  "image": "assets/photos/milestibas-taka-viesite.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 1.5,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "140–141"
+ },
+ {
+  "id": "niedraju-pilkas-purva-taka",
+  "name": {
+   "lv": "Niedrāju-Pilkas purva taka",
+   "en": "Niedrāji-Pilkas Bog Trail",
+   "ru": "Тропа болота Ниедраю-Пилкас"
+  },
+  "type": "bog",
+  "region": {
+   "lv": "Pilkas",
+   "en": "Pilkas",
+   "ru": "Пилкас"
+  },
+  "description": {
+   "lv": "Taka ved cauri Niedrāju-Pilkas purvam, kur purva ainavu papildina niedru audzes, ezeriņi un purva augi. Taka ved pa koka laipām cauri purvam, kur var vērot purva ainavu, ezeriņus un retus augus.",
+   "en": "The trail runs through Niedrāji-Pilkas Bog, where the bog landscape is complemented by reed beds, small lakes and bog plants. The trail runs on wooden boardwalks through the bog, where you can see bog landscapes, small bog lakes and rare plants.",
+   "ru": "Тропа идёт через болото Ниедраю-Пилкас, где болотный пейзаж дополняют заросли тростника, озёрца и болотные растения. Тропа идёт по деревянным настилам через болото, где можно увидеть болотистые пейзажи, болотные озёрца и редкие растения."
+  },
+  "lat": 57.6527,
+  "lng": 24.8985,
+  "image": "assets/photos/niedraju-pilkas-purva-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "142–143"
+ },
+ {
+  "id": "numernes-valna-taka",
+  "name": {
+   "lv": "Numernes vaļņa taka",
+   "en": "Numene Ridge Trail",
+   "ru": "Тропа гребня Нумерне"
+  },
+  "type": "peak",
+  "region": {
+   "lv": "Numernes vaļņa",
+   "en": "Numernes vaļņa",
+   "ru": "Гребень Нумерне"
+  },
+  "description": {
+   "lv": "Taka ved pa Numernes vaļņa — pauguru virkni, no kuras paveras skati apkārtnes mežiem un laukiem. Maršruts ved uz pauguru vai pilskalnu, no kura paveras plašs skats apkārtnē.",
+   "en": "The trail runs along the Numene ridge — a chain of rises — from which views open over the surrounding forests and fields. The route climbs to a hill or ancient castle hill, from where a wide view opens over the surroundings.",
+   "ru": "Тропа идёт по гребню Нумерне — цепи возвышенностей, с которых открываются виды на окружающие леса и поля. Маршрут ведёт на холм или городище, с которого открывается широкий вид на окрестности."
+  },
+  "lat": 56.8478,
+  "lng": 27.4897,
+  "image": "assets/photos/numernes-valna-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "medium",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 20,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "144–145"
+ },
+ {
+  "id": "ogres-zilie-kalni-un-dubkalnu",
+  "name": {
+   "lv": "Ogres Zilo kalnu un Dubkalnu ūdenskrātuves apkārtnes takas",
+   "en": "Ogre Blue Hills and Dubkalnu Reservoir Trails",
+   "ru": "Тропы Синих холмов Огре и водохранилища Дубкалну"
+  },
+  "type": "park",
+  "region": {
+   "lv": "Ogre",
+   "en": "Ogre",
+   "ru": "Огре"
+  },
+  "description": {
+   "lv": "Dabas parkā „Ogres Zilie kalni” izveidotas takas, kuru garākā — dabas daudzveidības taka — ir 12,9 km gara. Parka teritorijā atrodas Dubkalnu ūdenskrātuve, kas izveidojusies bijušā grants karjera vietā un var lepoties ar ļoti tīru un dzidru ūdeni. Taka ved cauri muižas vai parka ainavā — pa alejām, ap sakoptiem dārziem un vēsturiskiem objektiem.",
+   "en": "In Ogre Blue Hills Nature Park, trails have been created, the longest of which — the nature diversity trail — is 12.9 km. The park also holds the Dubkalnu reservoir, formed in a former gravel quarry and known for its very clean, clear water. The trail passes through a manor or park landscape — along alleys, tended gardens and historic sights.",
+   "ru": "В природном парке «Синие холмы Огре» проложены тропы, самая длинная из которых — тропа биоразнообразия — составляет 12,9 км. На территории парка находится водохранилище Дубкалну, образовавшееся на месте бывшего гравийного карьера и известное своей очень чистой и прозрачной водой. Тропа идёт через усадебный или парковый пейзаж — по аллеям, ухоженным садам и историческим объектам."
+  },
+  "lat": 56.84,
+  "lng": 24.52,
+  "image": "assets/photos/ogres-zilie-kalni-un-dubkalnu.jpg",
+  "rating": 4.7,
+  "difficulty": "medium",
+  "trailLengthKm": 12.9,
+  "elevationGainM": 80,
+  "durationHours": 4.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn",
+   "winter"
+  ],
+  "bookPage": "146–147"
+ },
+ {
+  "id": "orhideju-taka",
+  "name": {
+   "lv": "Orhideju taka",
+   "en": "Orchid Trail",
+   "ru": "Тропа орхидей"
+  },
+  "type": "meadow",
+  "region": {
+   "lv": "Engure",
+   "en": "Engure",
+   "ru": "Энгуре"
+  },
+  "description": {
+   "lv": "Engures ezera apkārtnē aug 22 no Latvijā sastopamajām 32 orhideju dzimtas sugām. Orhideju taka pieejama visu gadu, bet sevišķi ieteicama jūnijā, kad zied orhidejas, un tā ved cauri palieņu pļavām un mežam līdz putnu vērošanas tornim. Taka ved cauri zālājiem un pļavām, kur zied plašas augu kopienas un ligzdo putni.",
+   "en": "Around Engure Lake grow 22 of the 32 orchid species found in Latvia. The Orchid Trail is open all year but especially recommended in June, when the orchids bloom, leading through floodplain meadows and forest to a birdwatching tower. The trail crosses grasslands and meadows, where rich plant communities bloom and birds nest.",
+   "ru": "В окрестностях озера Энгюре растёт 22 из 32 видов орхидей, встречающихся в Латвии. Тропа орхидей открыта круглый год, но особенно рекомендуется в июне, когда цветут орхидеи, и ведёт через заливные луга и лес к башне наблюдения за птицами. Тропа идёт через луга и травяные угодья, где цветут разнообразные растения и гнездятся птицы."
+  },
+  "lat": 57.2581,
+  "lng": 23.1364,
+  "image": "assets/photos/orhideju-taka.jpg",
+  "rating": 4.6,
+  "difficulty": "easy",
+  "trailLengthKm": 3.5,
+  "elevationGainM": 10,
+  "durationHours": 2.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "148–151"
+ },
+ {
+  "id": "peter-ezera-dabas-taka",
+  "name": {
+   "lv": "Pēterezera dabas taka",
+   "en": "Pēterezers Lake Nature Trail",
+   "ru": "Природная тропа озера Петер"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Pēterezers",
+   "en": "Pēterezers",
+   "ru": "Озеро Петер"
+  },
+  "description": {
+   "lv": "Taka ved gar Pēterezera krastu Dundagas apkārtnē, kur ezera ainavu papildina apkārtnes meži un jūrmalas tuvums. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "The trail runs along the shore of Pēterezers Lake in the Dundaga area, where the lake landscape is complemented by the surrounding forests and proximity to the sea coast. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Тропа идёт вдоль берега озера Петер в окрестностях Дундаги, где озерный пейзаж дополняют окружающие леса и близость морского побережья. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 57.6484,
+  "lng": 22.2639,
+  "image": "assets/photos/peter-ezera-dabas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "152–153"
+ },
+ {
+  "id": "pietraga-sarkano-klintu-iepazisanas-taka",
+  "name": {
+   "lv": "Pietraga Sarkano klinšu iepazīšanas taka",
+   "en": "Pietraga Red Cliffs Discovery Trail",
+   "ru": "Познавательная тропа Красных скал Пьетрага"
+  },
+  "type": "cliff",
+  "region": {
+   "lv": "Pietraga",
+   "en": "Pietraga",
+   "ru": "Пьетрага"
+  },
+  "description": {
+   "lv": "Pietraga Sarkanās klintis ir vienas no krāšņākajām klintīm Salacas krastos — smilšakmens un dolomītsmilšakmens atsegumi abos upes krastos, un pats Pietrags ir klints rags, ko upe apliec no trim pusēm. Taka ved gar smilšakmens atsegumiem un klinšu sienām, kurās dažviet izveidojušās alas un nišas.",
+   "en": "The Pietraga Red Cliffs are among the most magnificent cliffs on the Salaca — sandstone and dolomitic sandstone outcrops on both banks of the river, and Pietrags itself is a cliff spur washed by the river on three sides. The trail runs along sandstone outcrops and cliff walls, with small caves and niches in places.",
+   "ru": "Красные скалы Пьетрага — одни из самых живописных скал на реке Салаца: песчаниковые и доломитизированные песчаниковые обнажения на обоих берегах реки, а сам Пьетраг — скальный выступ, омываемый рекой с трёх сторон. Тропа идёт вдоль песчаниковых обнажений и скальных стен, в которых местами образовались небольшие пещеры и ниши."
+  },
+  "lat": 57.8432,
+  "lng": 24.4848,
+  "image": "assets/photos/pietraga-sarkano-klintu-iepazisanas-taka.jpg",
+  "rating": 4.5,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 20,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "154–155"
+ },
+ {
+  "id": "pikenes-kraujas-iepazisanas-taka",
+  "name": {
+   "lv": "Piķenes kraujas iepazīšanas taka",
+   "en": "Piķene Cliff Discovery Trail",
+   "ru": "Познавательная тропа скалы Пикене"
+  },
+  "type": "cliff",
+  "region": {
+   "lv": "Piķenes krauja",
+   "en": "Piķenes krauja",
+   "ru": "Скала Пикене"
+  },
+  "description": {
+   "lv": "Taka ved gar Piķenes krauju Siguldas apkārtnē, kur smilšakmens atsegumi un Gaujas ielejas ainava veido Siguldas apkaimes raksturīgo skatu. Taka ved gar smilšakmens atsegumiem un klinšu sienām, kurās dažviet izveidojušās alas un nišas.",
+   "en": "The trail runs along the Piķene cliff in the Sigulda area, where sandstone outcrops and the Gauja valley landscape form the characteristic Sigulda scenery. The trail runs along sandstone outcrops and cliff walls, with small caves and niches in places.",
+   "ru": "Тропа идёт вдоль скалы Пикене в окрестностях Сигулды, где песчаниковые обнажения и пейзаж долины Гауи образуют характерный для окрестностей Сигулды вид. Тропа идёт вдоль песчаниковых обнажений и скальных стен, в которых местами образовались небольшие пещеры и ниши."
+  },
+  "lat": 57.1609,
+  "lng": 24.827,
+  "image": "assets/photos/pikenes-kraujas-iepazisanas-taka.jpg",
+  "rating": 4.4,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 20,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "156–159"
+ },
+ {
+  "id": "pilskalnes-siguldina",
+  "name": {
+   "lv": "Pilskalnes Siguldiņa",
+   "en": "Pilskalnes Siguldiņa",
+   "ru": "Сигулдинь Пильскальне"
+  },
+  "type": "peak",
+  "region": {
+   "lv": "Sigulda",
+   "en": "Sigulda",
+   "ru": "Сигулда"
+  },
+  "description": {
+   "lv": "Pilskalnes Siguldiņa ved uz pauguru Siguldas apkārtnē, no kura paveras skati apkārtnes ielejām un mežainajai ainavai. Maršruts ved uz pauguru vai pilskalnu, no kura paveras plašs skats apkārtnē.",
+   "en": "Pilskalnes Siguldiņa climbs to a rise in the Sigulda area, from which views open over the surrounding valleys and wooded landscape. The route climbs to a hill or ancient castle hill, from where a wide view opens over the surroundings.",
+   "ru": "Сигулдинь Пильскальне ведёт на возвышенность в окрестностях Сигулды, с которой открываются виды на окружающие долины и лесной пейзаж. Маршрут ведёт на холм или городище, с которого открывается широкий вид на окрестности."
+  },
+  "lat": 57.13,
+  "lng": 24.85,
+  "image": "assets/photos/pilskalnes-siguldina.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 1.5,
+  "elevationGainM": 20,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "160–161"
+ },
+ {
+  "id": "placu-purva-dabas-taka",
+  "name": {
+   "lv": "Planču purva dabas taka",
+   "en": "Planči Bog Nature Trail",
+   "ru": "Природная тропа болота Планчи"
+  },
+  "type": "bog",
+  "region": {
+   "lv": "Planči",
+   "en": "Planči",
+   "ru": "Планчи"
+  },
+  "description": {
+   "lv": "Taka ved cauri Planču purvam, kur purva ainavu papildina ezeriņi, purva priežu audzes un mitrāju augi. Taka ved pa koka laipām cauri purvam, kur var vērot purva ainavu, ezeriņus un retus augus.",
+   "en": "The trail runs through Planči Bog, where the bog landscape is complemented by small lakes, bog pine stands and wetland plants. The trail runs on wooden boardwalks through the bog, where you can see bog landscapes, small bog lakes and rare plants.",
+   "ru": "Тропа идёт через болото Планчи, где болотный пейзаж дополняют озёрца, насаждения болотной сосны и влаголюбивые растения. Тропа идёт по деревянным настилам через болото, где можно увидеть болотистые пейзажи, болотные озёрца и редкие растения."
+  },
+  "lat": 57.7647,
+  "lng": 26.0377,
+  "image": "assets/photos/placu-purva-dabas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "162–163"
+ },
+ {
+  "id": "preilu-dizkoku-taka",
+  "name": {
+   "lv": "Preiļu dižkoku taka",
+   "en": "Preiļi Giant Trees Trail",
+   "ru": "Тропа могучих деревьев Преили"
+  },
+  "type": "forest",
+  "region": {
+   "lv": "Preiļi",
+   "en": "Preiļi",
+   "ru": "Преили"
+  },
+  "description": {
+   "lv": "Taka ved cauri Preiļu apkārtnes mežam pie dižkokiem — veciem, spēcīgiem kokiem, kuru apkārtne iepazīstināma ar stendiem un pastaigu takām. Taka vijas cauri mežam, kur var vērot vecas audzes, dižkokus un meža dzīvnieku pēdas.",
+   "en": "The trail runs through the forest around Preiļi to the giant trees — old, powerful trees whose surroundings are introduced by boards and walking trails. The trail winds through the forest, where old stands, giant trees and traces of forest animals can be seen.",
+   "ru": "Тропа идёт через лес окрестностей Преили к могучим деревьям — старым, сильным деревьям, окрестности которых представлены на стендах и пешеходных тропах. Тропа петляет через лес, где можно увидеть старые насаждения, могучие деревья и следы лесных животных."
+  },
+  "lat": 56.23,
+  "lng": 26.74,
+  "image": "assets/photos/preilu-dizkoku-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "164–165"
+ },
+ {
+  "id": "purciema-baltas-kapas-taka",
+  "name": {
+   "lv": "Pūrciema Baltās kāpas taka",
+   "en": "Pūrciems White Dunes Trail",
+   "ru": "Тропа белых дюн Пурциема"
+  },
+  "type": "coast",
+  "region": {
+   "lv": "Pūrciems",
+   "en": "Pūrciems",
+   "ru": "Пурциемс"
+  },
+  "description": {
+   "lv": "Taka ved cauri Pūrciema Baltajām kāpām — smilšu kāpām pie jūras, kur ainava mainās no kāpu smiltīm līdz jūras krastam. Taka ved gar jūras krastu un kāpām, kur mainās ainava no smilšu pludmalēm līdz vēju pūstam mežam.",
+   "en": "The trail runs through the Pūrciems White Dunes — sand dunes by the sea, where the landscape changes from dune sand to the seashore. The trail runs along the sea coast and dunes, where the landscape changes from sandy beaches to wind-shaped forest.",
+   "ru": "Тропа идёт через Белые дюны Пурциема — песчаные дюны у моря, где пейзаж меняется от дюнного песка до морского берега. Тропа идёт вдоль морского побережья и дюн, где пейзаж меняется от песчаных пляжей до ветра изломанного леса."
+  },
+  "lat": 57.5815,
+  "lng": 22.6168,
+  "image": "assets/photos/purciema-baltas-kapas-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "166–167"
+ },
+ {
+  "id": "purezera-dabas-taka",
+  "name": {
+   "lv": "Purezera dabas taka",
+   "en": "Purezers Lake Nature Trail",
+   "ru": "Природная тропа озера Пуре"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Purezers",
+   "en": "Purezers",
+   "ru": "Озеро Пуре"
+  },
+  "description": {
+   "lv": "Taka ved gar Purezera krastu, kur ezera ainavu papildina apkārtnes meži un putnu dzīve. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "The trail runs along the shore of Purezers Lake, where the lake landscape is complemented by the surrounding forests and bird life. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Тропа идёт вдоль берега озера Пуре, где озерный пейзаж дополняют окружающие леса и жизнь птиц. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 57.681,
+  "lng": 24.9149,
+  "image": "assets/photos/purezera-dabas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "168–169"
+ },
+ {
+  "id": "ragakapas-dabas-takas",
+  "name": {
+   "lv": "Ragakāpas dabas takas",
+   "en": "Ragakāpa Nature Trails",
+   "ru": "Природные тропы мыса Рагакапа"
+  },
+  "type": "coast",
+  "region": {
+   "lv": "Ragakāpa",
+   "en": "Ragakāpa",
+   "ru": "Мыс Рагакапа"
+  },
+  "description": {
+   "lv": "Takas ved gar Ragakāpu Jūrmalā, kur jūras krasta ainavu papildina kāpas, meži un atpūtas vietas pie ūdens. Taka ved gar jūras krastu un kāpām, kur mainās ainava no smilšu pludmalēm līdz vēju pūstam mežam.",
+   "en": "Trails run along Ragakāpa in Jūrmala, where the seaside landscape is complemented by dunes, forests and recreation spots by the water. The trail runs along the sea coast and dunes, where the landscape changes from sandy beaches to wind-shaped forest.",
+   "ru": "Тропы идут вдоль мыса Рагакапа в Юрмале, где приморский пейзаж дополняют дюны, леса и места отдыха у воды. Тропа идёт вдоль морского побережья и дюн, где пейзаж меняется от песчаных пляжей до ветра изломанного леса."
+  },
+  "lat": 56.9961,
+  "lng": 23.9007,
+  "image": "assets/photos/ragakapas-dabas-takas.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "170–171"
+ },
+ {
+  "id": "randatu-klintu-un-tilderu-dabas-takas",
+  "name": {
+   "lv": "Randatu klinšu un Tilderu dabas takas",
+   "en": "Randati Cliffs and Tilderi Nature Trails",
+   "ru": "Природные тропы скал Рандати и Тилдери"
+  },
+  "type": "cliff",
+  "region": {
+   "lv": "Randati",
+   "en": "Randati",
+   "ru": "Рандати"
+  },
+  "description": {
+   "lv": "Takas ved gar Randatu klintīm un Tilderu apkaimi, kur smilšakmens atsegumi un apkārtnes meži veido raksturīgu Vidzemes ainavu. Taka ved gar smilšakmens atsegumiem un klinšu sienām, kurās dažviet izveidojušās alas un nišas.",
+   "en": "Trails run along the Randati cliffs and the Tilderi area, where sandstone outcrops and the surrounding forests form a characteristic Vidzeme landscape. The trail runs along sandstone outcrops and cliff walls, with small caves and niches in places.",
+   "ru": "Тропы идут вдоль скал Рандати и окрестностей Тилдери, где песчаниковые обнажения и окружающие леса образуют характерный пейзаж Видземе. Тропа идёт вдоль песчаниковых обнажений и скальных стен, в которых местами образовались небольшие пещеры и ниши."
+  },
+  "lat": 57.448,
+  "lng": 26.3493,
+  "image": "assets/photos/randatu-klintu-un-tilderu-dabas-takas.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 20,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "172–173"
+ },
+ {
+  "id": "randu-plavu-taka",
+  "name": {
+   "lv": "Randu pļavu taka",
+   "en": "Randu Meadows Trail",
+   "ru": "Тропа лугов Ранду"
+  },
+  "type": "meadow",
+  "region": {
+   "lv": "Randu pļavas",
+   "en": "Randu pļavas",
+   "ru": "Луги Ранду"
+  },
+  "description": {
+   "lv": "Taka ved cauri Randu pļavām — īpaši aizsargājamo pļavu teritorijai, kur zied plašas augu kopienas un ligzdo putni. Taka ved cauri zālājiem un pļavām, kur zied plašas augu kopienas un ligzdo putni.",
+   "en": "The trail runs through the Randu meadows — a specially protected meadow area, where rich plant communities bloom and birds nest. The trail crosses grasslands and meadows, where rich plant communities bloom and birds nest.",
+   "ru": "Тропа идёт через луга Ранду — особо охраняемую территорию лугов, где цветут богатые растительные сообщества и гнездятся птицы. Тропа идёт через луга и травяные угодья, где цветут разнообразные растения и гнездятся птицы."
+  },
+  "lat": 57.8293,
+  "lng": 24.3366,
+  "image": "assets/photos/randu-plavu-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "174–175"
+ },
+ {
+  "id": "raunas-iepazisanas-takas",
+  "name": {
+   "lv": "Raunas iepazīšanas takas",
+   "en": "Rauna Discovery Trails",
+   "ru": "Познавательные тропы Рауны"
+  },
+  "type": "trail",
+  "region": {
+   "lv": "Rauna",
+   "en": "Rauna",
+   "ru": "Рауна"
+  },
+  "description": {
+   "lv": "Iepazīšanas takas Raunā ved cauri apkārtnes mežiem un laukiem, iepazīstinot ar vietējo dabu un apkārtnes vēsturi. Labiekārtota pastaigu taka ar informācijas stendiem un atpūtas vietām, piemērota mierīgai iepazīšanās pastaigai.",
+   "en": "Discovery trails in Rauna run through the surrounding forests and fields, introducing the local nature and history of the area. A developed walking trail with information boards and rest places, suitable for a calm exploratory walk.",
+   "ru": "Познавательные тропы в Рауне проходят через окружающие леса и поля, знакомя с местной природой и историей местности. Обустроенная пешеходная тропа с информационными стендами и местами отдыха, подходящая для спокойной прогулки."
+  },
+  "lat": 57.3322,
+  "lng": 25.6067,
+  "image": "assets/photos/raunas-iepazisanas-takas.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 3.0,
+  "elevationGainM": 15,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "176–179"
+ },
+ {
+  "id": "remtes-muizas-parks-un-sajutu-taka",
+  "name": {
+   "lv": "Remtes muižas parks un Sajūtu taka",
+   "en": "Remte Manor Park and Sensation Trail",
+   "ru": "Парк усадьбы Ремте и Тропа ощущений"
+  },
+  "type": "park",
+  "region": {
+   "lv": "Remte",
+   "en": "Remte",
+   "ru": "Ремте"
+  },
+  "description": {
+   "lv": "Remtes muižas parks un Sajūtu taka ved cauri muižas parka ainavā, kur pastaiga papildināta ar sajūtu elementiem un parka vēsturi. Taka ved cauri muižas vai parka ainavā — pa alejām, ap sakoptiem dārziem un vēsturiskiem objektiem.",
+   "en": "Remte manor park and the Sensation Trail run through the manor park landscape, where the walk is complemented by sensory elements and park history. The trail passes through a manor or park landscape — along alleys, tended gardens and historic sights.",
+   "ru": "Парк усадьбы Ремте и Тропа ощущений проходят через усадебный парковый пейзаж, где прогулку дополняют сенсорные элементы и история парка. Тропа идёт через усадебный или парковый пейзаж — по аллеям, ухоженным садам и историческим объектам."
+  },
+  "lat": 56.7402,
+  "lng": 22.6923,
+  "image": "assets/photos/remtes-muizas-parks-un-sajutu-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "180–183"
+ },
+ {
+  "id": "rivas-loki",
+  "name": {
+   "lv": "“Rīvas loki”",
+   "en": "“Rīva Loops”",
+   "ru": "«Ривы петли»"
+  },
+  "type": "trail",
+  "region": {
+   "lv": "Rīva",
+   "en": "Rīva",
+   "ru": "Рива"
+  },
+  "description": {
+   "lv": "“Rīvas loki” ved cauri Rīvas apkārtnes mežiem un laukiem, iepazīstinot ar vietējo dabu un apkārtnes vēsturi. Labiekārtota pastaigu taka ar informācijas stendiem un atpūtas vietām, piemērota mierīgai iepazīšanās pastaigai.",
+   "en": "“Rīva Loops” runs through the forests and fields around Rīva, introducing the local nature and history of the area. A developed walking trail with information boards and rest places, suitable for a calm exploratory walk.",
+   "ru": "«Ривы петли» проходят через леса и поля окрестностей Рива, знакомя с местной природой и историей местности. Обустроенная пешеходная тропа с информационными стендами и местами отдыха, подходящая для спокойной прогулки."
+  },
+  "lat": 56.9079,
+  "lng": 21.4009,
+  "image": "assets/photos/rivas-loki.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "180–183"
+ },
+ {
+  "id": "saulrieta-taka",
+  "name": {
+   "lv": "Saulrieta taka",
+   "en": "Sunset Trail",
+   "ru": "Тропа заката"
+  },
+  "type": "trail",
+  "region": {
+   "lv": "Lucavsala",
+   "en": "Lucavsala",
+   "ru": "Луцавсала"
+  },
+  "description": {
+   "lv": "Saulrieta taka ved pa Lucavsalas apkārtni Rīgā, kur pastaiga vakaros savijas ar saulrieta skatiem pār Daugavu un pilsētas ainavu. Labiekārtota pastaigu taka ar informācijas stendiem un atpūtas vietām, piemērota mierīgai iepazīšanās pastaigai.",
+   "en": "The Sunset Trail runs around Lucavsala in Riga, where evening walks combine with sunset views over the Daugava and the city landscape. A developed walking trail with information boards and rest places, suitable for a calm exploratory walk.",
+   "ru": "Тропа заката идёт по окрестностям Луцавсалы в Риге, где вечерние прогулки сочетаются с видами заката над Даугавой и городским пейзажем. Обустроенная пешеходная тропа с информационными стендами и местами отдыха, подходящая для спокойной прогулки."
+  },
+  "lat": 56.9219,
+  "lng": 24.112,
+  "image": "assets/photos/saulrieta-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 1.5,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "184–185"
+ },
+ {
+  "id": "sedas-purva-kajnieku-marsruts",
+  "name": {
+   "lv": "Sedas purva kājnieku maršruts",
+   "en": "Seda Bog Walking Route",
+   "ru": "Пеший маршрут болота Седа"
+  },
+  "type": "bog",
+  "region": {
+   "lv": "Seda",
+   "en": "Seda",
+   "ru": "Седа"
+  },
+  "description": {
+   "lv": "Kājnieku maršruts ved cauri Sedas purvam, kur purva ainavu papildina ezeriņi un purva augi. Taka ved pa koka laipām cauri purvam, kur var vērot purva ainavu, ezeriņus un retus augus.",
+   "en": "The walking route runs through Seda Bog, where the bog landscape is complemented by small lakes and bog plants. The trail runs on wooden boardwalks through the bog, where you can see bog landscapes, small bog lakes and rare plants.",
+   "ru": "Пеший маршрут идёт через болото Седа, где болотный пейзаж дополняют озёрца и болотные растения. Тропа идёт по деревянным настилам через болото, где можно увидеть болотистые пейзажи, болотные озёрца и редкие растения."
+  },
+  "lat": 57.6503,
+  "lng": 25.751,
+  "image": "assets/photos/sedas-purva-kajnieku-marsruts.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "186–189"
+ },
+ {
+  "id": "sera-diku-taka",
+  "name": {
+   "lv": "Sēra dīķu taka",
+   "en": "Sulphur Ponds Trail",
+   "ru": "Тропа серных прудов"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Sēra dīķi",
+   "en": "Sēra dīķi",
+   "ru": "Серные пруды"
+  },
+  "description": {
+   "lv": "Taka ved gar Sēra dīķiem, kur avotu ūdens veido dīķus un mitrāju ainavu apkārtnē. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "The trail runs along the Sulphur Ponds, where spring water forms ponds and a wetland landscape in the area. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Тропа идёт вдоль Серных прудов, где родниковая вода образует пруды и ландшафт водно-болотных угодий в окрестностях. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 56.969,
+  "lng": 23.4795,
+  "image": "assets/photos/sera-diku-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "190–193"
+ },
+ {
+  "id": "sietinieza-taka",
+  "name": {
+   "lv": "Sietiņieža taka",
+   "en": "Sietiņiezis Trail",
+   "ru": "Тропа Сетиниез"
+  },
+  "type": "cliff",
+  "region": {
+   "lv": "Sietiņiezis",
+   "en": "Sietiņiezis",
+   "ru": "Сетиниез"
+  },
+  "description": {
+   "lv": "Taka ved pie Sietiņieža — smilšakmens atseguma Vaidavas apkārtnē, kur klints paceļas virs apkārtnes un atklāj ielejas ainavu. Taka ved gar smilšakmens atsegumiem un klinšu sienām, kurās dažviet izveidojušās alas un nišas.",
+   "en": "The trail leads to Sietiņiezis — a sandstone outcrop in the Vaidava area, where the cliff rises above the surroundings and reveals the valley landscape. The trail runs along sandstone outcrops and cliff walls, with small caves and niches in places.",
+   "ru": "Тропа ведёт к Сетиниезу — песчаниковому обнажению в окрестностях Вайдавы, где скала поднимается над окрестностями и открывает пейзаж долины. Тропа идёт вдоль песчаниковых обнажений и скальных стен, в которых местами образовались небольшие пещеры и ниши."
+  },
+  "lat": 57.4263,
+  "lng": 25.3861,
+  "image": "assets/photos/sietinieza-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "medium",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 30,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "194–195"
+ },
+ {
+  "id": "skanakalna-dabas-taka",
+  "name": {
+   "lv": "Skaņākalna dabas taka",
+   "en": "Skaņākalns Nature Trail",
+   "ru": "Природная тропа Сканакалн"
+  },
+  "type": "cliff",
+  "region": {
+   "lv": "Skaņākalns",
+   "en": "Skaņākalns",
+   "ru": "Сканакалн"
+  },
+  "description": {
+   "lv": "Taka aptver Salacas senlejas krāšņāko posmu ar smilšakmens atsegumiem, alām, avotiem un priežu mežaudzi. Takas galā atrodas 20 m augstā Skaņākalna klints, kuras atbalss ir vienīgā šāda veida atbalss Latvijā. Taka ved gar smilšakmens atsegumiem un klinšu sienām, kurās dažviet izveidojušās alas un nišas.",
+   "en": "The trail covers the most magnificent section of the ancient Salaca valley, with sandstone outcrops, caves, springs and pine forest. At the end of the trail stands the 20 m high Skaņākalns cliff, whose echo is the only such echo in Latvia. The trail runs along sandstone outcrops and cliff walls, with small caves and niches in places.",
+   "ru": "Тропа охватывает самый живописный участок древней долины Салацы с песчаниковыми обнажениями, пещерами, источниками и сосновым лесом. В конце тропы находится 20-метровая скала Сканакалн, эхо которой — единственное подобное эхо в Латвии. Тропа идёт вдоль песчаниковых обнажений и скальных стен, в которых местами образовались небольшие пещеры и ниши."
+  },
+  "lat": 57.8632,
+  "lng": 25.026,
+  "image": "assets/photos/skanakalna-dabas-taka.jpg",
+  "rating": 4.7,
+  "difficulty": "easy",
+  "trailLengthKm": 3.0,
+  "elevationGainM": 30,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "198–199"
+ },
+ {
+  "id": "skrivere-dendrologiskais-parks",
+  "name": {
+   "lv": "Skrīveru dendroloģiskā parka takas",
+   "en": "Skrīveri Dendrological Park Trails",
+   "ru": "Тропы дендрологического парка Скривери"
+  },
+  "type": "park",
+  "region": {
+   "lv": "Skrīveri",
+   "en": "Skrīveri",
+   "ru": "Скривери"
+  },
+  "description": {
+   "lv": "Takas ved cauri Skrīveru dendroloģiskā parka ainavā, kur dažādu koku un krūmu audzes papildina apkārtnes dabas ainavu. Taka ved cauri muižas vai parka ainavā — pa alejām, ap sakoptiem dārziem un vēsturiskiem objektiem.",
+   "en": "Trails run through the Skrīveri dendrological park landscape, where stands of various trees and shrubs complement the local natural landscape. The trail passes through a manor or park landscape — along alleys, tended gardens and historic sights.",
+   "ru": "Тропы проходят через пейзаж дендрологического парка Скривери, где насаждения различных деревьев и кустарников дополняют местный природный пейзаж. Тропа идёт через усадебный или парковый пейзаж — по аллеям, ухоженным садам и историческим объектам."
+  },
+  "lat": 56.6477,
+  "lng": 25.1197,
+  "image": "assets/photos/skrivere-dendrologiskais-parks.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "200–203"
+ },
+ {
+  "id": "slokas-ezera-taka",
+  "name": {
+   "lv": "Slokas ezera taka",
+   "en": "Sloka Lake Trail",
+   "ru": "Тропа озера Слока"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Sloka",
+   "en": "Sloka",
+   "ru": "Слока"
+  },
+  "description": {
+   "lv": "Taka ved gar Slokas ezera krastu, kur ezera ainavu papildina apkārtnes meži un putnu dzīve. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "The trail runs along the shore of Sloka Lake, where the lake landscape is complemented by the surrounding forests and bird life. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Тропа идёт вдоль берега озера Слока, где озерный пейзаж дополняют окружающие леса и жизнь птиц. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 56.9465,
+  "lng": 23.6284,
+  "image": "assets/photos/slokas-ezera-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 3.1,
+  "elevationGainM": 10,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "204–205"
+ },
+ {
+  "id": "sunu-taka-un-laimes-laca-taka",
+  "name": {
+   "lv": "Sūnu taka un Laimes Lāča taka",
+   "en": "Moss Trail and Happy Bear Trail",
+   "ru": "Тропа мха и Тропа Счастливого Медведя"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Skrīveri",
+   "en": "Skrīveri",
+   "ru": "Скривери"
+  },
+  "description": {
+   "lv": "Sūnu taka un Laimes Lāča taka Skrīveros atrodas gleznainā Kalnamuižas ezera krastā un piedāvā mierpilnu pastaigu dabas ielokā pa koka laipām gar ezera krastu. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "The Moss Trail and Happy Bear Trail in Skrīveri lie on the picturesque shore of Kalnamuiža Lake and offer a peaceful walk in a natural nook along the lake on wooden boardwalks. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Тропа мха и Тропа Счастливого Медведя в Скривери находятся на живописном берегу озера Калнамиужа и предлагают спокойную прогулку по природному уголку по деревянным настилам вдоль берега озера. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 56.6242,
+  "lng": 25.0417,
+  "image": "assets/photos/sunu-taka-un-laimes-laca-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 1.6,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "206–209"
+ },
+ {
+  "id": "svetes-palienes-plavu-taka",
+  "name": {
+   "lv": "Svētes palienes pļavu taka",
+   "en": "Svēte Floodplain Meadow Trail",
+   "ru": "Тропа заливных лугов Свенте"
+  },
+  "type": "meadow",
+  "region": {
+   "lv": "Svēte",
+   "en": "Svēte",
+   "ru": "Свенте"
+  },
+  "description": {
+   "lv": "Taka ved cauri Svētes palienes pļavām, kur zied plašas augu kopienas un ligzdo putni, un upes palienu ainava mainās ar ūdens līmeni. Taka ved cauri zālājiem un pļavām, kur zied plašas augu kopienas un ligzdo putni.",
+   "en": "The trail runs through the Svēte floodplain meadows, where rich plant communities bloom and birds nest, and the river floodplain landscape changes with the water level. The trail crosses grasslands and meadows, where rich plant communities bloom and birds nest.",
+   "ru": "Тропа идёт через заливные луга Свенте, где цветут богатые растительные сообщества и гнездятся птицы, а пейзаж речной поймы меняется с уровнем воды. Тропа идёт через луга и травяные угодья, где цветут разнообразные растения и гнездятся птицы."
+  },
+  "lat": 56.4119,
+  "lng": 23.4004,
+  "image": "assets/photos/svetes-palienes-plavu-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "210–211"
+ },
+ {
+  "id": "sliteres-dabas-taka",
+  "name": {
+   "lv": "Šlīteres dabas taka",
+   "en": "Šlītere Nature Trail",
+   "ru": "Природная тропа Шлитере"
+  },
+  "type": "coast",
+  "region": {
+   "lv": "Šlītere",
+   "en": "Šlītere",
+   "ru": "Шлитере"
+  },
+  "description": {
+   "lv": "Taka ved cauri Šlīteres apkārtnes jūrmalas ainavā, kur smilšu kāpas, meži un jūras krasts savijas Šlīteres dabas rezervāta teritorijā. Taka ved gar jūras krastu un kāpām, kur mainās ainava no smilšu pludmalēm līdz vēju pūstam mežam.",
+   "en": "The trail runs through the seaside landscape around Šlītere, where sand dunes, forests and the seashore meet in the territory of the Šlītere Nature Reserve. The trail runs along the sea coast and dunes, where the landscape changes from sandy beaches to wind-shaped forest.",
+   "ru": "Тропа идёт через приморский пейзаж окрестностей Шлитере, где песчаные дюны, леса и морской берег сочетаются на территории природного резервата Шлитере. Тропа идёт вдоль морского побережья и дюн, где пейзаж меняется от песчаных пляжей до ветра изломанного леса."
+  },
+  "lat": 57.6253,
+  "lng": 22.296,
+  "image": "assets/photos/sliteres-dabas-taka.jpg",
+  "rating": 4.5,
+  "difficulty": "easy",
+  "trailLengthKm": 3.0,
+  "elevationGainM": 15,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "212–213"
+ },
+ {
+  "id": "tak-u-gale",
+  "name": {
+   "lv": "“Tak-U-gāle”",
+   "en": "“Tak-U-gāle”",
+   "ru": "«Так-У-гале»"
+  },
+  "type": "trail",
+  "region": {
+   "lv": "Ventspils",
+   "en": "Ventspils",
+   "ru": "Вентспилс"
+  },
+  "description": {
+   "lv": "“Tak-U-gāle” ved cauri Ventspils apkārtnes mežainajai apkaimei, kur pastaiga savijas ar apkārtnes dabu un vietējiem stāstiem. Labiekārtota pastaigu taka ar informācijas stendiem un atpūtas vietām, piemērota mierīgai iepazīšanās pastaigai.",
+   "en": "“Tak-U-gāle” runs through the wooded area around Ventspils, where a walk combines with the local nature and stories. A developed walking trail with information boards and rest places, suitable for a calm exploratory walk.",
+   "ru": "«Так-У-гале» проходит через лесные окрестности Вентспилса, где прогулка сочетается с местной природой и историями. Обустроенная пешеходная тропа с информационными стендами и местами отдыха, подходящая для спокойной прогулки."
+  },
+  "lat": 57.3,
+  "lng": 22.2,
+  "image": "assets/photos/tak-u-gale.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "214–215"
+ },
+ {
+  "id": "templakalna-parka-dabas-taka",
+  "name": {
+   "lv": "Tempļakalna parka dabas taka",
+   "en": "Tempļakalns Park Nature Trail",
+   "ru": "Природная тропа парка Темплькалн"
+  },
+  "type": "peak",
+  "region": {
+   "lv": "Alūksne",
+   "en": "Alūksne",
+   "ru": "Алуксне"
+  },
+  "description": {
+   "lv": "Parka saules un ezera vēju apvītā 1 km gara pastaigu taka pa Tempļakalna parku Alūksnē. Tempļakalna virsotne un skatu platforma — Slavas templis Rotonda — paver plašu skatu pār gleznaino Alūksnes ezeru. Maršruts ved uz pauguru vai pilskalnu, no kura paveras plašs skats apkārtnē.",
+   "en": "A 1 km walking trail through Tempļakalns Park in Alūksne, bathed in sun and lake winds. The top of Tempļakalns and the viewing platform — the Rotunda Temple of Glory — open a wide view over the picturesque Lake Alūksne. The route climbs to a hill or ancient castle hill, from where a wide view opens over the surroundings.",
+   "ru": "Прогулочная тропа длиной 1 км через парк Темплькалн в Алуксне, озарённая солнцем и озерным ветром. Вершина Темплькална и смотровая площадка — Ротонда храма славы — открывают широкий вид на живописное озеро Алуксне. Маршрут ведёт на холм или городище, с которого открывается широкий вид на окрестности."
+  },
+  "lat": 57.463,
+  "lng": 27.034,
+  "image": "assets/photos/templakalna-parka-dabas-taka.jpg",
+  "rating": 4.4,
+  "difficulty": "easy",
+  "trailLengthKm": 1.0,
+  "elevationGainM": 20,
+  "durationHours": 0.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "216–217"
+ },
+ {
+  "id": "tirumnieku-purva-taka",
+  "name": {
+   "lv": "Tīrumnieku purva taka",
+   "en": "Tīrumnieki Bog Trail",
+   "ru": "Тропа болота Тирумниеки"
+  },
+  "type": "bog",
+  "region": {
+   "lv": "Tīrumnieki",
+   "en": "Tīrumnieki",
+   "ru": "Тирумниеки"
+  },
+  "description": {
+   "lv": "Taka ved cauri Tīrumnieku purvam, kur purva ainavu papildina ezeriņi, purva priežu audzes un mitrāju augi. Taka ved pa koka laipām cauri purvam, kur var vērot purva ainavu, ezeriņus un retus augus.",
+   "en": "The trail runs through Tīrumnieki Bog, where the bog landscape is complemented by small lakes, bog pine stands and wetland plants. The trail runs on wooden boardwalks through the bog, where you can see bog landscapes, small bog lakes and rare plants.",
+   "ru": "Тропа идёт через болото Тирумниеки, где болотный пейзаж дополняют озёрца, насаждения болотной сосны и влаголюбивые растения. Тропа идёт по деревянным настилам через болото, где можно увидеть болотистые пейзажи, болотные озёрца и редкие растения."
+  },
+  "lat": 56.9427,
+  "lng": 23.0773,
+  "image": "assets/photos/tirumnieku-purva-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "218–221"
+ },
+ {
+  "id": "trisciema-un-langas-upes-taka",
+  "name": {
+   "lv": "Trīsciema un Langas upes taka",
+   "en": "Trīsciems and Langa River Trail",
+   "ru": "Тропа Трисциема и реки Ланга"
+  },
+  "type": "river",
+  "region": {
+   "lv": "Langa",
+   "en": "Langa",
+   "ru": "Ланга"
+  },
+  "description": {
+   "lv": "Taka seko Langas upei, kur upes krasti un apkārtnes augi veido Rīgas tuvumā esošo upes ieleju. Taka seko upes krastam cauri mežainām gravām un līkumiem, kur upe veido krāčus un atsegumus.",
+   "en": "The trail follows the Langa river, where the riverbanks and surrounding plants form a river valley near Riga. The trail follows the riverbank through wooded gorges and bends, where the river forms rapids and outcrops.",
+   "ru": "Тропа следует за рекой Ланга, где берега реки и окружающие растения образуют речную долину рядом с Ригой. Тропа следует вдоль берега реки через лесистые овраги и излучины, где река образует пороги и обнажения."
+  },
+  "lat": 57.0854,
+  "lng": 24.1852,
+  "image": "assets/photos/trisciema-un-langas-upes-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 3.0,
+  "elevationGainM": 15,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "222–225"
+ },
+ {
+  "id": "vakarbulu-taka-un-pludmale",
+  "name": {
+   "lv": "Vakarbuļļu taka un Vakarbuļļu pludmale",
+   "en": "Vakarbuļi Trail and Vakarbuļi Beach",
+   "ru": "Тропа Вакарбули и пляж Вакарбули"
+  },
+  "type": "beach",
+  "region": {
+   "lv": "Vakarbuļi",
+   "en": "Vakarbuļi",
+   "ru": "Вакарбули"
+  },
+  "description": {
+   "lv": "Taka ved līdz Vakarbuļļu pludmalei Rīgas tuvumā, kur atpūtas vietas pie ūdens savijas ar apkārtnes dabu. Taka ved līdz pludmalei un atpūtas vietām pie ūdens, piemērota mierīgai pastaigai krastā.",
+   "en": "The trail leads to Vakarbuļi Beach near Riga, where waterside recreation spots meet the local nature. The trail leads to a beach and waterside recreation spots, suitable for a calm walk along the shore.",
+   "ru": "Тропа ведёт к пляжу Вакарбули рядом с Ригой, где места отдыха у воды сочетаются с местной природой. Тропа ведёт к пляжу и местам отдыха у воды, подходящая для спокойной прогулки вдоль берега."
+  },
+  "lat": 56.9989,
+  "lng": 23.9478,
+  "image": "assets/photos/vakarbulu-taka-un-pludmale.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 1.5,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "226–229"
+ },
+ {
+  "id": "valguma-dabas-gleznu-taka",
+  "name": {
+   "lv": "Valguma Dabas gleznu taka",
+   "en": "Valguma Nature Paintings Trail",
+   "ru": "Тропа природных картин Валгума"
+  },
+  "type": "forest",
+  "region": {
+   "lv": "Valguma",
+   "en": "Valguma",
+   "ru": "Валгума"
+  },
+  "description": {
+   "lv": "Dabas gleznu taka (4,5 km) vijas cauri atpūtas kompleksa „Valguma pasaule” mežiem, iepazīstina ar Slocenes upes stāvkrastiem un mierīgo Valguma ezeru, un takā ar krāsainu rāmju palīdzību burtiski ierāmētas dabas gleznas. Taka vijas cauri mežam, kur var vērot vecas audzes, dižkokus un meža dzīvnieku pēdas.",
+   "en": "The Nature Paintings Trail (4.5 km) winds through the forests of the “Valguma Pasaule” recreation complex, introducing the steep banks of the Slocene river and the calm Valguma Lake, with nature scenes literally framed by colourful frames along the trail. The trail winds through the forest, where old stands, giant trees and traces of forest animals can be seen.",
+   "ru": "Тропа природных картин (4,5 км) петляет через леса рекреационного комплекса «Валгума пасауле», знакомя с крутыми берегами реки Слокене и спокойным озером Валгума, а вдоль тропы цветные рамки буквально обрамляют природные картины. Тропа петляет через лес, где можно увидеть старые насаждения, могучие деревья и следы лесных животных."
+  },
+  "lat": 56.9899616,
+  "lng": 23.3155225,
+  "image": "assets/photos/valguma-dabas-gleznu-taka.jpg",
+  "rating": 4.4,
+  "difficulty": "easy",
+  "trailLengthKm": 4.5,
+  "elevationGainM": 30,
+  "durationHours": 2.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "230–231"
+ },
+ {
+  "id": "vasenieku-purva-taka",
+  "name": {
+   "lv": "Vasenieku purva taka",
+   "en": "Vasenieki Bog Trail",
+   "ru": "Тропа болота Васениеки"
+  },
+  "type": "bog",
+  "region": {
+   "lv": "Vasenieku purvs",
+   "en": "Vasenieku purvs",
+   "ru": "Болото Васениеки"
+  },
+  "description": {
+   "lv": "Taka ved cauri Vasenieku purvam, kur purva ainavu papildina ezeriņi un purva augi. Taka ved pa koka laipām cauri purvam, kur var vērot purva ainavu, ezeriņus un retus augus.",
+   "en": "The trail runs through Vasenieki Bog, where the bog landscape is complemented by small lakes and bog plants. The trail runs on wooden boardwalks through the bog, where you can see bog landscapes, small bog lakes and rare plants.",
+   "ru": "Тропа идёт через болото Васениеки, где болотный пейзаж дополняют озёрца и болотные растения. Тропа идёт по деревянным настилам через болото, где можно увидеть болотистые пейзажи, болотные озёрца и редкие растения."
+  },
+  "lat": 57.3458,
+  "lng": 22.1656,
+  "image": "assets/photos/vasenieku-purva-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "232–233"
+ },
+ {
+  "id": "veca-stendera-takas",
+  "name": {
+   "lv": "Vecā Stendera “Bildu ābices” un “Augstas gudrības grāmatas” takas",
+   "en": "Old Stender's “Picture Primer” and “Book of High Wisdom” Trails",
+   "ru": "Тропы Старого Стендера «Картинная азбука» и «Книга высокой мудрости»"
+  },
+  "type": "park",
+  "region": {
+   "lv": "Sunākste",
+   "en": "Sunākste",
+   "ru": "Сунаксте"
+  },
+  "description": {
+   "lv": "Takas veltītas Gothardam Frīdriham Stenderam jeb Vecajam Stenderam (1714–1796) — teologam, valodniekam un zinātniekam, kurš 1787. gadā pirmo reizi latviešu valodā izdeva „Bildu ābici”. Takas sākas pie Stendera baznīcas vecajiem kapiem Sunākstē un ved līdz bijušās mācītājmuižas vietai. Taka ved cauri muižas vai parka ainavā — pa alejām, ap sakoptiem dārziem un vēsturiskiem objektiem.",
+   "en": "The trails are dedicated to Gothard Friedrich Stender, the Old Stender (1714–1796) — theologian, linguist and scientist who in 1787 first published the “Picture Primer” in Latvian. The trails start at the old Stender church cemetery in Sunākste and lead to the site of the former parsonage. The trail passes through a manor or park landscape — along alleys, tended gardens and historic sights.",
+   "ru": "Тропы посвящены Готгарду Фридриху Стендеру, Старому Стендеру (1714–1796) — теологу, языковеду и учёному, который в 1787 году впервые издал на латышском языке «Картинную азбуку». Тропы начинаются у старого церковного кладбища Стендера в Сунаксте и ведут к месту бывшей священнической усадьбы. Тропа идёт через усадебный или парковый пейзаж — по аллеям, ухоженным садам и историческим объектам."
+  },
+  "lat": 56.4329,
+  "lng": 25.5219,
+  "image": "assets/photos/veca-stendera-takas.jpg",
+  "rating": 4.4,
+  "difficulty": "easy",
+  "trailLengthKm": 1.0,
+  "elevationGainM": 10,
+  "durationHours": 0.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "234–235"
+ },
+ {
+  "id": "vedzes-dabas-taka",
+  "name": {
+   "lv": "Vedzes dabas taka",
+   "en": "Vedze Nature Trail",
+   "ru": "Природная тропа Ведзе"
+  },
+  "type": "trail",
+  "region": {
+   "lv": "Vedze",
+   "en": "Vedze",
+   "ru": "Ведзе"
+  },
+  "description": {
+   "lv": "Taka ved cauri Vedzes apkārtnes mežiem un laukiem, iepazīstinot ar vietējo dabu un apkārtnes vēsturi. Labiekārtota pastaigu taka ar informācijas stendiem un atpūtas vietām, piemērota mierīgai iepazīšanās pastaigai.",
+   "en": "The trail runs through the forests and fields around Vedze, introducing the local nature and history of the area. A developed walking trail with information boards and rest places, suitable for a calm exploratory walk.",
+   "ru": "Тропа проходит через леса и поля окрестностей Ведзе, знакомя с местной природой и историей местности. Обустроенная пешеходная тропа с информационными стендами и местами отдыха, подходящая для спокойной прогулки."
+  },
+  "lat": 57.0546,
+  "lng": 22.5915,
+  "image": "assets/photos/vedzes-dabas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "236–237"
+ },
+ {
+  "id": "vejupites-gravas-taka",
+  "name": {
+   "lv": "Vējupītes gravas taka",
+   "en": "Vējupīte Gorges Trail",
+   "ru": "Тропа оврагов Вейупите"
+  },
+  "type": "cliff",
+  "region": {
+   "lv": "Vējupīte",
+   "en": "Vējupīte",
+   "ru": "Вейупите"
+  },
+  "description": {
+   "lv": "Taka ved cauri Vējupītes gravām Siguldas apkārtnē, kur gravas veido krāšņus atsegumus un klinšu sienas apkārtnes mežos. Taka ved gar smilšakmens atsegumiem un klinšu sienām, kurās dažviet izveidojušās alas un nišas.",
+   "en": "The trail runs through the Vējupīte gorges in the Sigulda area, where the gorges form striking outcrops and cliff walls in the surrounding forests. The trail runs along sandstone outcrops and cliff walls, with small caves and niches in places.",
+   "ru": "Тропа идёт через овраги Вейупите в окрестностях Сигулды, где овраги образуют живописные обнажения и скальные стены в окружающих лесах. Тропа идёт вдоль песчаниковых обнажений и скальных стен, в которых местами образовались небольшие пещеры и ниши."
+  },
+  "lat": 57.1482,
+  "lng": 24.9216,
+  "image": "assets/photos/vejupites-gravas-taka.jpg",
+  "rating": 4.4,
+  "difficulty": "medium",
+  "trailLengthKm": 3.0,
+  "elevationGainM": 40,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "238–241"
+ },
+ {
+  "id": "ventas-upes-kreisā-krasta-taka",
+  "name": {
+   "lv": "Ventas upes kreisā krasta taka",
+   "en": "Venta River Left Bank Trail",
+   "ru": "Тропа левого берега реки Вента"
+  },
+  "type": "river",
+  "region": {
+   "lv": "Kuldīga",
+   "en": "Kuldīga",
+   "ru": "Кулдига"
+  },
+  "description": {
+   "lv": "Taka ved gar Ventas upes kreiso krastu, kur upes ieleja un apkārtnes meži veido Kuldīgas apkārtnes raksturīgo ainavu. Taka seko upes krastam cauri mežainām gravām un līkumiem, kur upe veido krāčus un atsegumus.",
+   "en": "The trail runs along the left bank of the Venta river, where the river valley and surrounding forests form the characteristic landscape around Kuldīga. The trail follows the riverbank through wooded gorges and bends, where the river forms rapids and outcrops.",
+   "ru": "Тропа идёт вдоль левого берега реки Вента, где речная долина и окружающие леса образуют характерный пейзаж окрестностей Кулдиги. Тропа следует вдоль берега реки через лесистые овраги и излучины, где река образует пороги и обнажения."
+  },
+  "lat": 56.95,
+  "lng": 21.99,
+  "image": "assets/photos/ventas-upes-kreisā-krasta-taka.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 3.0,
+  "elevationGainM": 15,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "242–243"
+ },
+ {
+  "id": "vesetas-palienes-purva-taka",
+  "name": {
+   "lv": "Vesetas palienes purva taka",
+   "en": "Veseta Floodplain Bog Trail",
+   "ru": "Тропа пойменного болота Везета"
+  },
+  "type": "bog",
+  "region": {
+   "lv": "Vesetas palienes purvs",
+   "en": "Vesetas palienes purvs",
+   "ru": "Болото поймы Везеты"
+  },
+  "description": {
+   "lv": "Vesetas palienes purva taka ved cauri zāļu un pārejas purviem gar Vesetas upi, kur upes paliene veido īpašu mitrāju ainavu ar retām augu sugām un purva dzīvniekiem. Taka ved pa koka laipām cauri purvam, kur var vērot purva ainavu, ezeriņus un retus augus.",
+   "en": "The Veseta Floodplain Bog Trail runs through grass and transitional bogs along the Veseta river, where the river floodplain forms a special wetland landscape with rare plant species and bog animals. The trail runs on wooden boardwalks through the bog, where you can see bog landscapes, small bog lakes and rare plants.",
+   "ru": "Тропа пойменного болота Везета идёт через злаковые и переходные болота вдоль реки Везета, где речная пойма образует особый ландшафт водно-болотных угодий с редкими видами растений и болотными животными. Тропа идёт по деревянным настилам через болото, где можно увидеть болотистые пейзажи, болотные озёрца и редкие растения."
+  },
+  "lat": 56.6979853,
+  "lng": 25.8072905,
+  "image": "assets/photos/vesetas-palienes-purva-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "244–245"
+ },
+ {
+  "id": "vilces-dabas-parka-takas",
+  "name": {
+   "lv": "Vilces dabas parka takas",
+   "en": "Vilce Nature Park Trails",
+   "ru": "Тропы природного парка Вильце"
+  },
+  "type": "park",
+  "region": {
+   "lv": "Vilce",
+   "en": "Vilce",
+   "ru": "Вильце"
+  },
+  "description": {
+   "lv": "Takas ved cauri Vilces dabas parka ainavā, kur parka alejas un apkārtnes meži veido mierīgu pastaigu apvidu. Taka ved cauri muižas vai parka ainavā — pa alejām, ap sakoptiem dārziem un vēsturiskiem objektiem.",
+   "en": "Trails run through the Vilce Nature Park landscape, where park alleys and surrounding forests form a calm walking area. The trail passes through a manor or park landscape — along alleys, tended gardens and historic sights.",
+   "ru": "Тропы проходят через пейзаж природного парка Вильце, где парковые аллеи и окружающие леса образуют спокойную местность для прогулок. Тропа идёт через усадебный или парковый пейзаж — по аллеям, ухоженным садам и историческим объектам."
+  },
+  "lat": 56.421,
+  "lng": 23.547,
+  "image": "assets/photos/vilces-dabas-parka-takas.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "246–247"
+ },
+ {
+  "id": "visraga-dabas-taka",
+  "name": {
+   "lv": "Vīsraga dabas taka",
+   "en": "Vīsrags Nature Trail",
+   "ru": "Природная тропа Висраг"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Burtnieki",
+   "en": "Burtnieki",
+   "ru": "Буртниеки"
+  },
+  "description": {
+   "lv": "Vīsraga dabas taka ir izveidota dabas liegumā „Burtnieku ezera pļavas”. Tā sākas pie Burtnieku muižas parka Sudraba vārtiem, cauri parkam vedot uz Burtnieka ezera un Ēķinupes palieņu pļavām, kas ir starptautiski nozīmīga aizsargājamo putnu ligzdošanas vieta. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "The Vīsrags nature trail is created in the “Burtnieki Lake Meadows” nature reserve. It starts at the Silver Gate of Burtnieki Manor Park, then leads through the park to Burtnieks Lake and the Ēķinupe floodplain meadows, an internationally important nesting place for protected birds. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Природная тропа Висраг создана в природном резервате «Лугами озера Буртниеки». Она начинается у Серебряных ворот парка усадьбы Буртниеки и через парк ведёт к озеру Буртниеки и заливным лугам реки Экинупе — международно значимому месту гнездования охраняемых птиц. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 57.698,
+  "lng": 25.2769,
+  "image": "assets/photos/visraga-dabas-taka.jpg",
+  "rating": 4.4,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 26,
+  "durationHours": 0.75,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "248–249"
+ },
+ {
+  "id": "vizlas-dabas-taka",
+  "name": {
+   "lv": "Vizlas dabas taka",
+   "en": "Vizla Nature Trail",
+   "ru": "Природная тропа Визла"
+  },
+  "type": "river",
+  "region": {
+   "lv": "Vizla",
+   "en": "Vizla",
+   "ru": "Визла"
+  },
+  "description": {
+   "lv": "Taka seko Vizlas upes krastam, kur upes ieleja un apkārtnes augi veido raksturīgu upes ainavu. Taka seko upes krastam cauri mežainām gravām un līkumiem, kur upe veido krāčus un atsegumus.",
+   "en": "The trail follows the Vizla riverbank, where the river valley and surrounding plants form a characteristic river landscape. The trail follows the riverbank through wooded gorges and bends, where the river forms rapids and outcrops.",
+   "ru": "Тропа следует вдоль берега реки Визла, где речная долина и окружающие растения образуют характерный речной пейзаж. Тропа следует вдоль берега реки через лесистые овраги и излучины, где река образует пороги и обнажения."
+  },
+  "lat": 57.3754,
+  "lng": 26.2397,
+  "image": "assets/photos/vizlas-dabas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "250–251"
+ },
+ {
+  "id": "zakumujas-dabas-taka",
+  "name": {
+   "lv": "Zaķumuižas dabas taka",
+   "en": "Zaķumuiža Nature Trail",
+   "ru": "Природная тропа Закумуйжа"
+  },
+  "type": "park",
+  "region": {
+   "lv": "Zaķumuiža",
+   "en": "Zaķumuiža",
+   "ru": "Закумуйжа"
+  },
+  "description": {
+   "lv": "Taka ved cauri Zaķumuižas apkārtnes parku un mežu ainavā, kur muižas vēsture savijas ar apkārtnes dabu. Taka ved cauri muižas vai parka ainavā — pa alejām, ap sakoptiem dārziem un vēsturiskiem objektiem.",
+   "en": "The trail runs through the park and forest landscape around Zaķumuiža, where manor history meets the local nature. The trail passes through a manor or park landscape — along alleys, tended gardens and historic sights.",
+   "ru": "Тропа идёт через парковый и лесной пейзаж окрестностей Закумуйжа, где усадебная история сочетается с местной природой. Тропа идёт через усадебный или парковый пейзаж — по аллеям, ухоженным садам и историческим объектам."
+  },
+  "lat": 56.9702,
+  "lng": 24.4786,
+  "image": "assets/photos/zakumujas-dabas-taka.jpg",
+  "rating": 4.2,
+  "difficulty": "easy",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 15,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "252–253"
+ },
+ {
+  "id": "zibgravas-dabas-taka",
+  "name": {
+   "lv": "Žibgravas dabas taka",
+   "en": "Žibgrava Nature Trail",
+   "ru": "Природная тропа Жибграва"
+  },
+  "type": "cliff",
+  "region": {
+   "lv": "Alsunga",
+   "en": "Alsunga",
+   "ru": "Алсунга"
+  },
+  "description": {
+   "lv": "Žibgravas dabas takas nosaukums jau pats par sevi liecina par dabas takas galveno vērtību — gravu, kuras augstums vietām sasniedz 15 m. Taka vijas caur paugurainu meža reljefu gar Kauliņupītes gleznaino, līkumoto krastu divos lokos — garajā un īsajā. Taka ved gar smilšakmens atsegumiem un klinšu sienām, kurās dažviet izveidojušās alas un nišas.",
+   "en": "The name of the Žibgrava nature trail itself hints at its main value — a gorge whose height reaches 15 m in places. The trail winds through hilly forest terrain along the picturesque, winding bank of the Kauliņupīte in two loops — a long and a short one. The trail runs along sandstone outcrops and cliff walls, with small caves and niches in places.",
+   "ru": "Название природной тропы Жибграва само по себе указывает на её главную ценность — овраг, высота которого местами достигает 15 м. Тропа петляет по холмистой лесной местности вдоль живописного, извилистого берега реки Каулинапите двумя кругами — длинным и коротким. Тропа идёт вдоль песчаниковых обнажений и скальных стен, в которых местами образовались небольшие пещеры и ниши."
+  },
+  "lat": 56.9843,
+  "lng": 21.5785,
+  "image": "assets/photos/zibgravas-dabas-taka.jpg",
+  "rating": 4.6,
+  "difficulty": "easy",
+  "trailLengthKm": 1.5,
+  "elevationGainM": 20,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "bookPage": "254–255"
+ },
+ {
+  "id": "ventas-rumba",
+  "name": {
+   "lv": "Ventas rumba",
+   "en": "Venta Rapid",
+   "ru": "Вента румба"
+  },
+  "type": "waterfall",
+  "region": {
+   "lv": "Kuldīga",
+   "en": "Kuldīga",
+   "ru": "Кулдига"
+  },
+  "description": {
+   "lv": "Ventas rumba Kuldīgā ir unikāls dabas piemineklis Latvijā — platākais ūdenskritums Eiropā. Ūdenskrituma platums ir ap 100–110 metriem, bet palu laikā sasniedz pat 249 metrus, un augstums ir 1,8–2 metri. Taka ved pie ūdenskrituma un upes straujteces, kur ūdens rit pār klinšu slieksni.",
+   "en": "Venta Rapid in Kuldīga is a unique natural monument in Latvia — the widest waterfall in Europe. The waterfall is about 100–110 metres wide, reaching up to 249 metres during floods, and 1.8–2 metres high. The trail leads to a waterfall and rapids, where the water tumbles over a rocky ledge.",
+   "ru": "Вента румба в Кулдиге — уникальный природный памятник Латвии, самый широкий водопад в Европе. Ширина водопада составляет около 100–110 метров, а во время половодий достигает 249 метров, а высота — 1,8–2 метра. Тропа ведёт к водопаду и порогам, где вода шумит, переваливая через скальный уступ."
+  },
+  "lat": 56.9683,
+  "lng": 21.9794,
+  "image": "assets/photos/ventas-rumba.jpg",
+  "rating": 4.9,
+  "difficulty": "easy",
+  "trailLengthKm": 1.2,
+  "elevationGainM": 5,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn",
+   "winter"
+  ]
+ },
+ {
+  "id": "vaidavas-udenskritums",
+  "name": {
+   "lv": "Vaidavas ūdenskritums",
+   "en": "Vaidava Waterfall",
+   "ru": "Водопад Вайдава"
+  },
+  "type": "waterfall",
+  "region": {
+   "lv": "Vaidava",
+   "en": "Vaidava",
+   "ru": "Vaidava"
+  },
+  "description": {
+   "lv": "Vaidavas ūdenskritums ir lielākais dabīgais ūdenskritums Latvijā, kas atrodas Vaidavas upes ielejā Alūksnes apkārtnē, un tā augstums sasniedz apmēram 3,5 m. Taka ved pie ūdenskrituma un upes straujteces, kur ūdens rit pār klinšu slieksni.",
+   "en": "The Vaidava Waterfall is the largest natural waterfall in Latvia, in the Vaidava river valley near Alūksne, and its height reaches about 3.5 m. The trail leads to a waterfall and rapids, where the water tumbles over a rocky ledge.",
+   "ru": "Водопад Вайдава — крупнейший естественный водопад Латвии, расположенный в долине реки Вайдава в окрестностях Алуксне, его высота достигает примерно 3,5 м. Тропа ведёт к водопаду и порогам, где вода шумит, переваливая через скальный уступ."
+  },
+  "lat": 57.4884,
+  "lng": 26.853,
+  "image": "assets/photos/vaidavas-udenskritums.jpg",
+  "rating": 4.7,
+  "difficulty": "easy",
+  "trailLengthKm": 1.2,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ]
+ },
+ {
+  "id": "araisu-pilskalns",
+  "name": {
+   "lv": "Āraišu pilskalns",
+   "en": "Āraiši Castle Hill",
+   "ru": "Городище Арайши"
+  },
+  "type": "peak",
+  "region": {
+   "lv": "Āraiši",
+   "en": "Āraiši",
+   "ru": "Āraiši"
+  },
+  "description": {
+   "lv": "Āraišu pilskalns ir viens no ievērojamākajiem pilskalniem Latvijā, kur zem ūdens saglabājušies senās apdzīvotības paliekas un no pilskalna paveras skats apkārtnes ainavā. Maršruts ved uz pauguru vai pilskalnu, no kura paveras plašs skats apkārtnē.",
+   "en": "Āraiši Castle Hill is one of the most remarkable castle hills in Latvia, where remains of an ancient settlement survive under water and a view opens over the surrounding landscape from the hill. The route climbs to a hill or ancient castle hill, from where a wide view opens over the surroundings.",
+   "ru": "Городище Арайши — одно из самых примечательных городищ Латвии, где под водой сохранились останки древнего поселения, а с городища открывается вид на окружающий пейзаж. Маршрут ведёт на холм или городище, с которого открывается широкий вид на окрестности."
+  },
+  "lat": 57.2531,
+  "lng": 25.2778,
+  "image": "assets/photos/araisu-pilskalns.jpg",
+  "rating": 4.6,
+  "difficulty": "easy",
+  "trailLengthKm": 1.5,
+  "elevationGainM": 20,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ]
+ },
+ {
+  "id": "lubans",
+  "name": {
+   "lv": "Lubāns",
+   "en": "Lake Lubāns",
+   "ru": "Озеро Лубанис"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Lubāna",
+   "en": "Lubāna",
+   "ru": "Лубанис"
+  },
+  "description": {
+   "lv": "Lubāns ir lielākais ezers Latvijā, kas pazīstams ar savām plašajām niedrāju audzēm un putnu daudzveidību, īpaši gājienu laikā. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "Lake Lubāns is the largest lake in Latvia, known for its vast reed beds and bird diversity, especially during migration. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Лубанис — крупнейшее озеро Латвии, известное своими обширными зарослями тростника и разнообразием птиц, особенно в период миграций. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 56.74,
+  "lng": 26.94,
+  "image": "assets/photos/lubans.jpg",
+  "rating": 4.5,
+  "difficulty": "easy",
+  "trailLengthKm": null,
+  "elevationGainM": null,
+  "durationHours": 2.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ]
+ },
+ {
+  "id": "raz-nas-ezers",
+  "name": {
+   "lv": "Rāznas ezers",
+   "en": "Lake Rāzna",
+   "ru": "Озеро Разне"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Rāznas ezers",
+   "en": "Rāznas ezers",
+   "ru": "Озеро Разне"
+  },
+  "description": {
+   "lv": "Rāznas ezers ir otrs lielākais ezers Latvijā, kas pazīstams ar saviem līkumotajiem krastiem, salām un apkārtnes mežaino ainavu. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "Lake Rāzna is the second largest lake in Latvia, known for its winding shores, islands and the surrounding wooded landscape. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Озеро Разне — второе по величине озеро Латвии, известное своими извилистыми берегами, островами и окружающим лесным пейзажем. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 56.42,
+  "lng": 27.5,
+  "image": "assets/photos/raz-nas-ezers.jpg",
+  "rating": 4.6,
+  "difficulty": "easy",
+  "trailLengthKm": null,
+  "elevationGainM": null,
+  "durationHours": 2.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ]
+ },
+ {
+  "id": "burtnieku-ezers",
+  "name": {
+   "lv": "Burtnieku ezers",
+   "en": "Lake Burtnieks",
+   "ru": "Озеро Буртниеки"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Burtnieki",
+   "en": "Burtnieki",
+   "ru": "Буртниеки"
+  },
+  "description": {
+   "lv": "Burtnieku ezers ir viens no lielākajiem Vidzemes ezeriem, kuras krastā atrodas Burtnieku muižas parks un apkārtnes pļavas, kas ir putnu ligzdošanas vieta. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "Lake Burtnieks is one of the largest lakes of Vidzeme, whose shore holds Burtnieki manor park and surrounding meadows that are a bird nesting place. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Озеро Буртниеки — одно из крупнейших озёр Видземе, на берегу которого находятся парк усадьбы Буртниеки и окружающие луга, являющиеся местом гнездования птиц. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 57.69,
+  "lng": 25.28,
+  "image": "assets/photos/burtnieku-ezers.jpg",
+  "rating": 4.4,
+  "difficulty": "easy",
+  "trailLengthKm": null,
+  "elevationGainM": null,
+  "durationHours": 2.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ]
+ },
+ {
+  "id": "mersrags",
+  "name": {
+   "lv": "Mērsrags",
+   "en": "Mērsrags Dunes",
+   "ru": "Дюны Мерсраг"
+  },
+  "type": "coast",
+  "region": {
+   "lv": "Mērsrags",
+   "en": "Mērsrags",
+   "ru": "Мерсраг"
+  },
+  "description": {
+   "lv": "Mērsrags ir pazīstams ar savām smilšu kāpām un jūras krasta ainavu, kur kāpu meži un pludmales veido vienu no raksturīgākajām Vidzemes piekrastes vietām. Taka ved gar jūras krastu un kāpām, kur mainās ainava no smilšu pludmalēm līdz vēju pūstam mežam.",
+   "en": "Mērsrags is known for its sand dunes and seaside landscape, where dune forests and beaches form one of the most characteristic coastal places of Vidzeme. The trail runs along the sea coast and dunes, where the landscape changes from sandy beaches to wind-shaped forest.",
+   "ru": "Мерсраг известен своими песчаными дюнами и приморским пейзажем, где дюнные леса и пляжи образуют одно из самых характерных прибрежных мест Видземе. Тропа идёт вдоль морского побережья и дюн, где пейзаж меняется от песчаных пляжей до ветра изломанного леса."
+  },
+  "lat": 57.3322,
+  "lng": 23.1311,
+  "image": "assets/photos/mersrags.jpg",
+  "rating": 4.5,
+  "difficulty": "easy",
+  "trailLengthKm": 2.5,
+  "elevationGainM": 15,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ]
+ },
+ {
+  "id": "siguldas-alas",
+  "name": {
+   "lv": "Siguldas alas",
+   "en": "Sigulda Caves",
+   "ru": "Пещеры Сигулды"
+  },
+  "type": "cave",
+  "region": {
+   "lv": "Sigulda",
+   "en": "Sigulda",
+   "ru": "Сигулда"
+  },
+  "description": {
+   "lv": "Siguldas alas ir smilšakmens alas Gaujas ielejas atsegumos, kur upes ūdeņi veidojuši nišas un pazemes telpas, kas ir vienas no Siguldas raksturīgākajām dabas vietām. Taka ved gar alu un klinšu atsegumiem, ko veidojuši upes ūdeņi un ledāja darbība.",
+   "en": "The Sigulda Caves are sandstone caves in the outcrops of the Gauja valley, where river water formed niches and underground chambers — one of the most characteristic natural places of Sigulda. The trail runs past caves and cliff outcrops shaped by river water and glacial action.",
+   "ru": "Пещеры Сигулды — песчаниковые пещеры в обнажениях долины Гауи, где речные воды сформировали ниши и подземные камеры — одно из самых характерных природных мест Сигулды. Тропа идёт мимо пещер и скальных обнажений, сформированных речными водами и ледниковой деятельностью."
+  },
+  "lat": 57.13,
+  "lng": 24.85,
+  "image": "assets/photos/siguldas-alas.jpg",
+  "rating": 4.6,
+  "difficulty": "medium",
+  "trailLengthKm": 2.0,
+  "elevationGainM": 30,
+  "durationHours": 1.5,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ]
+ },
+ {
+  "id": "cesu-alas",
+  "name": {
+   "lv": "Cēsu alas",
+   "en": "Cēsis Caves",
+   "ru": "Пещеры Цесиса"
+  },
+  "type": "cave",
+  "region": {
+   "lv": "Cēsis",
+   "en": "Cēsis",
+   "ru": "Цесис"
+  },
+  "description": {
+   "lv": "Cēsu alas atrodas Gaujas ielejas atsegumos Cēsu apkārtnē, kur smilšakmens klinšu sienās izveidojušās alas un nišas. Taka ved gar alu un klinšu atsegumiem, ko veidojuši upes ūdeņi un ledāja darbība.",
+   "en": "The Cēsis Caves lie in the outcrops of the Gauja valley around Cēsis, where caves and niches formed in the sandstone cliff walls. The trail runs past caves and cliff outcrops shaped by river water and glacial action.",
+   "ru": "Пещеры Цесиса находятся в обнажениях долины Гауи в окрестностях Цесиса, где в песчаниковых скальных стенах образовались пещеры и ниши. Тропа идёт мимо пещер и скальных обнажений, сформированных речными водами и ледниковой деятельностью."
+  },
+  "lat": 57.31,
+  "lng": 25.27,
+  "image": "assets/photos/cesu-alas.jpg",
+  "rating": 4.5,
+  "difficulty": "easy",
+  "trailLengthKm": 1.5,
+  "elevationGainM": 20,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ]
+ },
+ {
+  "id": "strautinu-udenskritums",
+  "name": {
+   "lv": "Strautiņu ūdenskritums",
+   "en": "Strautiņi Waterfall",
+   "ru": "Водопад Страутини"
+  },
+  "type": "waterfall",
+  "region": {
+   "lv": "Strautiņi",
+   "en": "Strautiņi",
+   "ru": "Страутини"
+  },
+  "description": {
+   "lv": "Strautiņu ūdenskritums ir viens no ievērojamākajiem ūdenskritumiem Latgalē, kur upes ūdens rit pār klinšu slieksni apkārtnes meža ainavā. Taka ved pie ūdenskrituma un upes straujteces, kur ūdens rit pār klinšu slieksni.",
+   "en": "Strautiņi Waterfall is one of the most remarkable waterfalls in Latgale, where river water tumbles over a rocky ledge in the surrounding forest landscape. The trail leads to a waterfall and rapids, where the water tumbles over a rocky ledge.",
+   "ru": "Водопад Страутини — один из примечательных водопадов Латгалии, где речная вода шумит, переваливая через скальный уступ в окружающем лесном пейзаже. Тропа ведёт к водопаду и порогам, где вода шумит, переваливая через скальный уступ."
+  },
+  "lat": 55.8595,
+  "lng": 26.5725,
+  "image": "assets/photos/strautinu-udenskritums.jpg",
+  "rating": 4.4,
+  "difficulty": "easy",
+  "trailLengthKm": 1.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ]
+ },
+ {
+  "id": "pavilosta",
+  "name": {
+   "lv": "Pāvilosta",
+   "en": "Pāvilosta Seaside",
+   "ru": "Приморье Павелос"
+  },
+  "type": "coast",
+  "region": {
+   "lv": "Pāvilosta",
+   "en": "Pāvilosta",
+   "ru": "Павелос"
+  },
+  "description": {
+   "lv": "Pāvilosta ir vēsturisks zvejas osta, kur jūras krasta ainavu papildina bāka, piestātnes un apkārtnes kāpas. Taka ved gar jūras krastu un kāpām, kur mainās ainava no smilšu pludmalēm līdz vēju pūstam mežam.",
+   "en": "Pāvilosta is a historic fishing port, where the seaside landscape is complemented by a lighthouse, piers and the surrounding dunes. The trail runs along the sea coast and dunes, where the landscape changes from sandy beaches to wind-shaped forest.",
+   "ru": "Павелос — исторический рыбный порт, где приморский пейзаж дополняют маяк, пирсы и окружающие дюны. Тропа идёт вдоль морского побережья и дюн, где пейзаж меняется от песчаных пляжей до ветра изломанного леса."
+  },
+  "lat": 56.8889,
+  "lng": 21.1825,
+  "image": "assets/photos/pavilosta.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": 1.5,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ]
+ },
+ {
+  "id": "saunags",
+  "name": {
+   "lv": "Saunags",
+   "en": "Saunags Cape",
+   "ru": "Мыс Саунэг"
+  },
+  "type": "coast",
+  "region": {
+   "lv": "Saunags",
+   "en": "Saunags",
+   "ru": "Саунэг"
+  },
+  "description": {
+   "lv": "Saunags ir jūras krasta rags Kolkas apkārtnē, kur kāpas un meži veido raksturīgu ziemeļkurzemes piekrastes ainavu. Taka ved gar jūras krastu un kāpām, kur mainās ainava no smilšu pludmalēm līdz vēju pūstam mežam.",
+   "en": "Saunags is a seaside cape in the Kolka area, where dunes and forests form a characteristic North Kurzeme coastal landscape. The trail runs along the sea coast and dunes, where the landscape changes from sandy beaches to wind-shaped forest.",
+   "ru": "Саунэг — морской выступ в окрестностях Колки, где дюны и леса образуют характерный прибрежный пейзаж Северной Курземе. Тропа идёт вдоль морского побережья и дюн, где пейзаж меняется от песчаных пляжей до ветра изломанного леса."
+  },
+  "lat": 57.7184,
+  "lng": 22.4328,
+  "image": "assets/photos/saunags.jpg",
+  "rating": 4.4,
+  "difficulty": "easy",
+  "trailLengthKm": 1.0,
+  "elevationGainM": 10,
+  "durationHours": 1.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ]
+ },
+ {
+  "id": "drizera-ezers",
+  "name": {
+   "lv": "Drīzera ezers",
+   "en": "Lake Drīdzis",
+   "ru": "Озеро Дризерис"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Drīzera ezers",
+   "en": "Drīzera ezers",
+   "ru": "Озеро Дризерис"
+  },
+  "description": {
+   "lv": "Drīzera ezers ir ievērojams ezers Latgalē, kas pazīstams ar savām salām un apkārtnes mežaino ainavu. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "Lake Drīdzis is a remarkable lake in Latgale, known for its islands and the surrounding wooded landscape. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Озеро Дризерис — примечательное озеро Латгалии, известное своими островами и окружающим лесным пейзажем. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 56.42,
+  "lng": 27.6,
+  "image": "assets/photos/drizera-ezers.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": null,
+  "elevationGainM": null,
+  "durationHours": 2.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ]
+ },
+ {
+  "id": "usmas-ezers",
+  "name": {
+   "lv": "Usmas ezers",
+   "en": "Lake Usma",
+   "ru": "Озеро Усма"
+  },
+  "type": "lake",
+  "region": {
+   "lv": "Usmas ezers",
+   "en": "Usmas ezers",
+   "ru": "Озеро Усма"
+  },
+  "description": {
+   "lv": "Usmas ezers ir viens no lielākajiem ezeriem Kurzemē, kur ezera ainavu papildina apkārtnes meži un zvejnieku ciema vēsture. Maršruts ved gar ezera krastu, kur paveras skati uz ūdeni, un apkārtnē var vērot putnus un krasta augus.",
+   "en": "Lake Usma is one of the largest lakes in Kurzeme, where the lake landscape is complemented by the surrounding forests and the history of a fishing village. The route follows the lakeshore, opening views over the water, with birds and shoreline plants along the way.",
+   "ru": "Озеро Усма — одно из крупнейших озёр Курземе, где озерный пейзаж дополняют окружающие леса и история рыбацкой деревни. Маршрут идёт вдоль берега озера, откуда открываются виды на воду, а по пути можно встретить птиц и прибрежную растительность."
+  },
+  "lat": 56.75,
+  "lng": 22.3,
+  "image": "assets/photos/usmas-ezers.jpg",
+  "rating": 4.3,
+  "difficulty": "easy",
+  "trailLengthKm": null,
+  "elevationGainM": null,
+  "durationHours": 2.0,
+  "bestSeasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ]
+ }
+]
