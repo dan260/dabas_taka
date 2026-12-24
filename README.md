@@ -26,7 +26,7 @@ Opening `index.html` via `file://` will not work: the data is loaded with
 1. Push the repository to GitHub.
 2. Settings → Pages → Source: **Deploy from a branch**, branch `main`,
    folder `/ (root)`.
-3. The site will be available at `https://<username>.github.io/<repository>/`.
+3. The site will be available at https://dan260.github.io/dabas_taka/.
 
 ## Pages
 
