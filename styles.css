@@ -254,8 +254,33 @@ body.page-scroll { height: auto; min-height: 100vh; }
 
 /* --- Мобильная версия --- */
 @media (max-width: 820px) {
-  .layout { flex-direction: column; }
-  .sidebar { width: auto; order: 2; overflow-y: visible; }
-  .map-wrap { height: 55vh; flex-shrink: 0; order: 1; }
-  .detail-panel { width: auto; left: 16px; }
+  /* Страница прокручивается целиком: карта — блок фиксированной
+     высоты сверху, фильтры и карточки — ниже. */
+  body { height: auto; }
+  .layout { flex: none; flex-direction: column; }
+  .map-wrap { flex: 0 0 auto; height: 48vh; order: 1; }
+  .sidebar { width: auto; order: 2; overflow-y: visible; padding: 12px; }
+  /* Карточка места — нижний лист поверх карты, а не панель на весь экран. */
+  .detail-panel { width: auto; left: 12px; right: 12px; top: auto; bottom: 12px; max-height: 62%; padding: 12px; }
+  .detail-hero { height: 160px; }
+  .catalog-page, .place-page { padding: 12px; }
+  .place-card { padding: 14px; }
+  .toast { left: 12px; right: 12px; transform: none; text-align: center; }
+
+  /* Шапка: переносится в две строки — название + действия сверху,
+     навигация отдельной строкой. */
+  .topbar { flex-wrap: wrap; row-gap: 8px; padding: 10px 12px; }
+  .topbar-text { flex: 1 1 auto; min-width: 0; }
+  .topbar h1 { font-size: 1.1rem; }
+  .topbar-actions { margin-left: auto; }
+  .topbar-nav { order: 3; width: 100%; }
+  .topbar-nav .nav-link { flex: 1; text-align: center; }
+}
+
+@media (max-width: 560px) {
+  /* На совсем узких экранах прячем подзаголовок и счётчик мест. */
+  #site-subtitle, .places-count { display: none; }
+  .catalog-filters { grid-template-columns: 1fr; }
+  .places-grid { grid-template-columns: 1fr; }
+  .btn-row .btn { flex: 1 1 45%; }
 }
