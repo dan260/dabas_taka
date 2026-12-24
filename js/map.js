@@ -1,11 +1,5 @@
 "use strict";
 
-// ============================================================
-//  Страница карты: маркеры, фильтры, точка пользователя,
-//  карточка места.
-//  Список всех мест — на places.html.
-// ============================================================
-
 const CONFIG = window.APP_CONFIG;
 const { TYPE_META, typeLabel, filterPlaces, loadPlaces, escapeHtml,
         getStoredUserPoint, setStoredUserPoint } = window.NatureData;
@@ -71,7 +65,6 @@ function initMap() {
   L.tileLayer(CONFIG.map.tileUrl, { attribution: CONFIG.map.tileAttribution }).addTo(map);
   markerLayer = L.layerGroup().addTo(map);
 
-  // Клик по карте — только в режиме выбора точки пользователя.
   map.on("click", (e) => {
     if (state.pickMode) setUserPoint(e.latlng.lat, e.latlng.lng, "click");
   });
@@ -141,8 +134,6 @@ function applyFilters() {
   renderMarkers();
 }
 
-// Маркер открытого места подсвечивается и становится крупнее,
-// остальные — обычным размером.
 let markersById = new Map();
 
 function updateMarkerSelection() {
@@ -172,8 +163,6 @@ function renderMarkers() {
   updateMarkerSelection();
 }
 
-// ---------- Карточка места ----------
-
 function openDetail(place, { fly } = {}) {
   state.activePlaceId = place.id;
   $("detail-content").innerHTML = placeCardHTML(place, {
@@ -192,9 +181,6 @@ function closeDetail() {
   updateMarkerSelection();
 }
 
-// Перерисовка уже открытой карточки, когда точка пользователя
-// установлена, перемещена или сброшена — чтобы блок «От вашей
-// точки» всегда соответствовал актуальной точке.
 function refreshOpenDetail() {
   if (!state.activePlaceId || $("detail-panel").hidden) return;
   const place = state.places.find((p) => p.id === state.activePlaceId);
@@ -206,11 +192,9 @@ function refreshOpenDetail() {
   }
 }
 
-// ---------- Точка пользователя ----------
-
 function setUserPoint(lat, lng, source) {
   state.userPoint = { lat, lng };
-  setStoredUserPoint(state.userPoint); // страницы списка и места увидят ту же точку
+  setStoredUserPoint(state.userPoint); 
 
   if (userMarker) map.removeLayer(userMarker);
   restoreUserMarker(state.userPoint);
@@ -252,8 +236,6 @@ function setPickMode(on) {
   $("pick-mode-hint").hidden = !on;
   map.getContainer().style.cursor = on ? "crosshair" : "";
 }
-
-// ---------- Привязка событий ----------
 
 function bindEvents() {
   $("btn-geolocation").addEventListener("click", () => {

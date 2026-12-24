@@ -1,12 +1,5 @@
 "use strict";
 
-// ============================================================
-//  Переводы интерфейса.
-//  Ключ верхнего уровня — код языка. Чтобы добавить язык,
-//  достаточно добавить сюда его словарь и запись в
-//  config.languages, а в data/places.json — переводы полей.
-// ============================================================
-
 window.I18N = {
   en: {
     nav: { map: "Map", allPlaces: "All places" },
@@ -285,10 +278,6 @@ window.I18N = {
   },
 };
 
-// ============================================================
-//  Движок i18n: выбор языка, переводы, локализация полей данных.
-// ============================================================
-
 window.NatureI18n = (() => {
   const CONFIG = window.APP_CONFIG;
   const STORAGE_KEY = "nature-lang";
@@ -297,13 +286,11 @@ window.NatureI18n = (() => {
     return (CONFIG.languages || []).map((l) => l.code);
   }
 
-  // Порядок определения: сохранённый выбор → ?lang= → язык
-  // браузера (если он поддерживается) → defaultLanguage из конфига.
   function getLanguage() {
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
       if (saved && supportedCodes().includes(saved)) return saved;
-    } catch { /* localStorage недоступен */ }
+    } catch {  }
     const param = new URLSearchParams(location.search).get("lang");
     if (param && supportedCodes().includes(param)) return param;
     const browser = (navigator.language || "").slice(0, 2).toLowerCase();
@@ -331,9 +318,6 @@ window.NatureI18n = (() => {
     return value;
   }
 
-  // Локализованное поле данных: объект {en: "…", ru: "…"} или строка.
-  // Если перевода на текущий язык нет — фолбэк на defaultLanguage,
-  // затем на первое доступное значение.
   function localize(value, lang = current) {
     if (value == null) return value;
     if (typeof value === "string") return value;
@@ -345,12 +329,10 @@ window.NatureI18n = (() => {
 
   function setLanguage(code) {
     if (!supportedCodes().includes(code)) return;
-    try { localStorage.setItem(STORAGE_KEY, code); } catch { /* ignore */ }
+    try { localStorage.setItem(STORAGE_KEY, code); } catch {  }
     location.reload();
   }
 
-  // Статичные надписи в HTML: <span data-i18n="filters.title">…
-  // и плейсхолдеры: <input data-i18n-placeholder="filters.searchPlaceholder">.
   function applyStaticTranslations(root = document) {
     root.querySelectorAll("[data-i18n]").forEach((el) => {
       el.textContent = t(el.dataset.i18n);

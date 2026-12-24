@@ -1,13 +1,7 @@
 "use strict";
 
-// ============================================================
-//  Общие данные и утилиты для всех страниц сайта.
-//  Загружается после config.js, до страничного скрипта.
-// ============================================================
-
 window.NatureData = (() => {
-  // Иконки типов — здесь, подписи — в словаре переводов (js/i18n.js),
-  // потому что они зависят от текущего языка.
+
   const TYPE_META = {
     waterfall: { icon: "💧" },
     peak: { icon: "⛰️" },
@@ -33,8 +27,6 @@ window.NatureData = (() => {
 
   const DIFFICULTY_ORDER = { easy: 1, medium: 2, hard: 3 };
 
-  // Точка пользователя хранится в localStorage, чтобы страницы
-  // (карта, список, карточка места) видели одну и ту же точку.
   const STORAGE_KEY = "nature-user-point";
 
   function getStoredUserPoint() {
@@ -51,7 +43,7 @@ window.NatureData = (() => {
       if (point) localStorage.setItem(STORAGE_KEY, JSON.stringify(point));
       else localStorage.removeItem(STORAGE_KEY);
     } catch {
-      /* localStorage недоступен — работаем только в памяти страницы */
+
     }
   }
 
@@ -77,9 +69,7 @@ window.NatureData = (() => {
   }
 
   function distanceFromUser(place, userPoint) {
-    // Расстояние считается только при явно установленной точке
-    // пользователя; без точки возвращается null, и блок
-    // «От вашей точки» в карточке не показывается.
+
     if (!userPoint
       || typeof userPoint.lat !== "number" || typeof userPoint.lng !== "number"
       || !Number.isFinite(userPoint.lat) || !Number.isFinite(userPoint.lng)) {
@@ -94,15 +84,10 @@ window.NatureData = (() => {
     return response.json();
   }
 
-  // Фильтрация + сортировка. Критерии — plain-объект:
-  // { query, type, season, difficulty, maxTrailKm, maxDistanceKm,
-  //   onlyWithTrail, sort }
-  // maxTrailKm === 15 и maxDistanceKm === 500 означают
-  // «без ограничений» (максимум слайдера).
   function filterPlaces(places, criteria, userPoint) {
     const filtered = places.filter((place) => {
       if (criteria.query) {
-        // Поиск по локализованным (текущий язык) имени, региону и типу.
+
         const haystack = `${window.NatureI18n.localize(place.name)} ${window.NatureI18n.localize(place.region)} ${typeLabel(place.type)}`.toLowerCase();
         if (!haystack.includes(criteria.query)) return false;
       }

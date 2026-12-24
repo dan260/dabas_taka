@@ -1,10 +1,5 @@
 "use strict";
 
-// ============================================================
-//  Страница «Все места»: сетка карточек со всеми фильтрами.
-//  Клик по карточке — отдельная страница места (place.html?id=).
-// ============================================================
-
 const CONFIG = window.APP_CONFIG;
 const { TYPE_META, typeLabel, filterPlaces, distanceFromUser, formatTravelTime, loadPlaces,
         escapeHtml, getStoredUserPoint } = window.NatureData;

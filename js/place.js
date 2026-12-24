@@ -1,10 +1,5 @@
 "use strict";
 
-// ============================================================
-//  Отдельная страница места: place.html?id=<id>
-//  Карточка строится общим модулем js/place-card.js.
-// ============================================================
-
 const CONFIG = window.APP_CONFIG;
 const { loadPlaces, getStoredUserPoint } = window.NatureData;
 const { placeCardHTML } = window.NatureCard;
@@ -51,7 +46,6 @@ async function load() {
   const content = document.getElementById("place-content");
   content.innerHTML = placeCardHTML(place, { userPoint: getStoredUserPoint() });
 
-  // Кнопка «Показать на карте»: карта откроет карточку по #<id>.
   const actions = document.createElement("div");
   actions.className = "detail-section";
   actions.innerHTML = `<a class="btn btn-primary" href="index.html#${encodeURIComponent(place.id)}">${escapeHtmlText(t("placePage.showOnMap"))}</a>`;
